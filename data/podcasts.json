@@ -60,6 +60,16 @@
     "publishedAt": "2026-11-09T01:00:45Z"
   },
   {
+    "id": "fa1fc280",
+    "type": "podcast",
+    "title": "What If We Find Aliens? (w/ Astrophysicist Adam Frank)",
+    "description": "alienlife #extraterrestrial #astrobiology Are we on the verge of discovering alien life? Astrophysicist and author Adam Frank joins ...",
+    "url": "https://www.youtube.com/watch?v=aQh8QumzMoY",
+    "image": "https://i.ytimg.com/vi/aQh8QumzMoY/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-16T15:00:06Z"
+  },
+  {
     "id": "bfc8f4ef",
     "type": "podcast",
     "title": "Stanton T. Friedman | Cosmic Watergate, Flying Saucers, and the UFO Cover Up",
@@ -70,16 +80,6 @@
     "publishedAt": "2026-11-13T15:00:06Z"
   },
   {
-    "id": "fa1fc280",
-    "type": "podcast",
-    "title": "What If We Find Aliens? (w/ Astrophysicist Adam Frank)",
-    "description": "alienlife #extraterrestrial #astrobiology Are we on the verge of discovering alien life? Astrophysicist and author Adam Frank joins ...",
-    "url": "https://www.youtube.com/watch?v=aQh8QumzMoY",
-    "image": "https://i.ytimg.com/vi/aQh8QumzMoY/hqdefault.jpg",
-    "source": "Somewhere in the Skies w/ Ryan Sprague",
-    "publishedAt": "2026-11-11T14:35:51Z"
-  },
-  {
     "id": "b4aab72e",
     "type": "podcast",
     "title": "Love and Saucers | The Bizarre Alien Encounters of David Huggins",
@@ -88,6 +88,16 @@
     "image": "https://i.ytimg.com/vi/jRgSddn2xuE/hqdefault.jpg",
     "source": "Somewhere in the Skies w/ Ryan Sprague",
     "publishedAt": "2026-11-09T15:00:06Z"
+  },
+  {
+    "id": "fc2311a5",
+    "type": "podcast",
+    "title": "Ep 2380: Jeffrey Kripal: The Flip",
+    "description": "Tonight, Wednesday on FADE to BLACK: Jeffrey Kripal, acclaimed author of The Flip and How to Think Impossibly, explores ...",
+    "url": "https://www.youtube.com/watch?v=eZYQ4SFdfTU",
+    "image": "https://i.ytimg.com/vi/eZYQ4SFdfTU/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-11-12T05:05:06Z"
   },
   {
     "id": "be53bd88",
@@ -108,16 +118,6 @@
     "image": "https://i.ytimg.com/vi/pueVd0iPJks/hqdefault.jpg",
     "source": "FADE TO BLACK Radio",
     "publishedAt": "2026-11-06T05:05:41Z"
-  },
-  {
-    "id": "08cade53",
-    "type": "podcast",
-    "title": "Ep 2375: Tue: Jen Kruse and Jena Grover: The She-Squatchers!",
-    "description": "Tonight, Tuesday on FADE to BLACK: Join the She-Squatchers for an extraordinary Bigfoot journey through Northern Minnesota, ...",
-    "url": "https://www.youtube.com/watch?v=u3cizoeQPok",
-    "image": "https://i.ytimg.com/vi/u3cizoeQPok/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-11-04T05:07:54Z"
   },
   {
     "id": "eafac7ac",
