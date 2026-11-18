@@ -60,66 +60,6 @@
     "publishedAt": "2026-11-09T01:00:45Z"
   },
   {
-    "id": "fa1fc280",
-    "type": "podcast",
-    "title": "What If We Find Aliens? (w/ Astrophysicist Adam Frank)",
-    "description": "alienlife #extraterrestrial #astrobiology Are we on the verge of discovering alien life? Astrophysicist and author Adam Frank joins ...",
-    "url": "https://www.youtube.com/watch?v=aQh8QumzMoY",
-    "image": "https://i.ytimg.com/vi/aQh8QumzMoY/hqdefault.jpg",
-    "source": "Somewhere in the Skies w/ Ryan Sprague",
-    "publishedAt": "2026-11-16T15:00:06Z"
-  },
-  {
-    "id": "bfc8f4ef",
-    "type": "podcast",
-    "title": "Stanton T. Friedman | Cosmic Watergate, Flying Saucers, and the UFO Cover Up",
-    "description": "On this classic episode of Somewhere in the Skies, UFO researchers, journalists, and podcasters join Ryan to honor the late ...",
-    "url": "https://www.youtube.com/watch?v=fX4Sg6DVpRg",
-    "image": "https://i.ytimg.com/vi/fX4Sg6DVpRg/hqdefault.jpg",
-    "source": "Somewhere in the Skies w/ Ryan Sprague",
-    "publishedAt": "2026-11-13T15:00:06Z"
-  },
-  {
-    "id": "b4aab72e",
-    "type": "podcast",
-    "title": "Love and Saucers | The Bizarre Alien Encounters of David Huggins",
-    "description": "documentary #Aliens #AlienAbduction What happens when a man claims to have spent his entire life in contact with ...",
-    "url": "https://www.youtube.com/watch?v=jRgSddn2xuE",
-    "image": "https://i.ytimg.com/vi/jRgSddn2xuE/hqdefault.jpg",
-    "source": "Somewhere in the Skies w/ Ryan Sprague",
-    "publishedAt": "2026-11-09T15:00:06Z"
-  },
-  {
-    "id": "fc2311a5",
-    "type": "podcast",
-    "title": "Ep 2380: Jeffrey Kripal: The Flip",
-    "description": "Tonight, Wednesday on FADE to BLACK: Jeffrey Kripal, acclaimed author of The Flip and How to Think Impossibly, explores ...",
-    "url": "https://www.youtube.com/watch?v=eZYQ4SFdfTU",
-    "image": "https://i.ytimg.com/vi/eZYQ4SFdfTU/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-11-12T05:05:06Z"
-  },
-  {
-    "id": "be53bd88",
-    "type": "podcast",
-    "title": "Ep 2378: Derek Condit: The Skagit Triangle",
-    "description": "Tonight, Monday on FADE to BLACK: Derek Condit discusses his Sasquatch encounters, UFO activity, and the mysterious Skagit ...",
-    "url": "https://www.youtube.com/watch?v=SsBprXqoV3Y",
-    "image": "https://i.ytimg.com/vi/SsBprXqoV3Y/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-11-10T05:09:22Z"
-  },
-  {
-    "id": "16390cd1",
-    "type": "podcast",
-    "title": "Ep 2377: Caroline Cory: Film: Superhuman 2",
-    "description": "Tonight, Thursday on FADE to BLACK: Caroline Cory will talk about her new film, Superhuman 2: The Rebirth. She'll explore ...",
-    "url": "https://www.youtube.com/watch?v=pueVd0iPJks",
-    "image": "https://i.ytimg.com/vi/pueVd0iPJks/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-11-06T05:05:41Z"
-  },
-  {
     "id": "eafac7ac",
     "type": "podcast",
     "title": "Have You Seen Something in the Sky? Tell Me Your Story",
@@ -150,36 +90,6 @@
     "publishedAt": "2026-06-03T21:30:06Z"
   },
   {
-    "id": "2b098166",
-    "type": "podcast",
-    "title": "Researcher Discusses Top UFO Cases of All Time - Vinnie Adams | ep. 107",
-    "description": "AREA 52 Shop: https://www.area52.shop Ridge's biggest sale of the year is here! Head to https://ridge.com/AREA52 to get up to ...",
-    "url": "https://www.youtube.com/watch?v=dhayjLhr0eA",
-    "image": "https://i.ytimg.com/vi/dhayjLhr0eA/hqdefault.jpg",
-    "source": "Area52",
-    "publishedAt": "2026-11-13T17:00:25Z"
-  },
-  {
-    "id": "1c3ceeac",
-    "type": "podcast",
-    "title": "Episode #1 - British UFO Cases, The Calvine Photo, Orbs &amp; Disclosure | Chat With Vinnie Adams",
-    "description": "Welcome to the first episode of Beyond With Sean For the very first conversation, I'm joined by Vinnie Adams, UFO/UAP ...",
-    "url": "https://www.youtube.com/watch?v=0mVqWzvslUo",
-    "image": "https://i.ytimg.com/vi/0mVqWzvslUo/hqdefault.jpg",
-    "source": "Search With Sean",
-    "publishedAt": "2026-10-05T22:02:42Z"
-  },
-  {
-    "id": "c296fd7a",
-    "type": "podcast",
-    "title": "The UFO Conversation - Chris Ramsay",
-    "description": "Chris is the host of the hugely popular YouTube channel 'Area 52\". He joins Vinnie to talk all things UFO/UAP!",
-    "url": "https://www.youtube.com/watch?v=fzXxeguFeGI",
-    "image": "https://i.ytimg.com/vi/fzXxeguFeGI/hqdefault.jpg",
-    "source": "Disclosure Team",
-    "publishedAt": "2026-07-30T08:39:47Z"
-  },
-  {
     "id": "1f302b65",
     "type": "podcast",
     "title": "Joe Rogan Experience #2560 - David Grusch",
@@ -198,5 +108,15 @@
     "image": "https://i.ytimg.com/vi/OwksWJifxYk/hqdefault.jpg",
     "source": "Area52",
     "publishedAt": "2026-08-28T16:00:30Z"
+  },
+  {
+    "id": "c7b9d620",
+    "type": "podcast",
+    "title": "&quot;I Was Inside A UFO.&quot; | Area 51 Whistleblower Bob Lazar",
+    "description": "Bob Lazar says that between December 1988 and April 1989 he worked as a senior staff physicist at S4, a facility built into a ...",
+    "url": "https://www.youtube.com/watch?v=PHoU0wxVF9Q",
+    "image": "https://i.ytimg.com/vi/PHoU0wxVF9Q/hqdefault.jpg",
+    "source": "GSP Podcast",
+    "publishedAt": "2026-08-04T16:00:06Z"
   }
 ]
