@@ -10,16 +10,6 @@
     "publishedAt": "2026-11-17T05:00:08Z"
   },
   {
-    "id": "db4c2452",
-    "type": "video",
-    "title": "UAP Top 10 Episode 9",
-    "description": "UAP TOP 10: THE BIGGEST UAP STORIES OF THE WEEK | EPISODE 9 Welcome to Episode 9 of UAP TOP 10, your weekly ...",
-    "url": "https://www.youtube.com/watch?v=b6xXzhT_sjQ",
-    "image": "https://i.ytimg.com/vi/b6xXzhT_sjQ/hqdefault.jpg",
-    "source": "ANOMALOUS Documentary",
-    "publishedAt": "2026-11-15T15:43:19Z"
-  },
-  {
     "id": "b57e6a2c",
     "type": "video",
     "title": "Is the President Read In on UFOs ? - Episode 3",
@@ -28,6 +18,16 @@
     "image": "https://i.ytimg.com/vi/Noz_XhWhxh8/hqdefault.jpg",
     "source": "Immaculate 51",
     "publishedAt": "2026-11-13T05:28:22Z"
+  },
+  {
+    "id": "13205c03",
+    "type": "video",
+    "title": "Jeremy Corbell,George Knapp, Matt Laslo - Weaponized #uap #disclosure #ufo",
+    "description": "uap, ufo, disclosure #uap #disclosure #ufo subscribe now !",
+    "url": "https://www.youtube.com/watch?v=Z2pBDGU-YnY",
+    "image": "https://i.ytimg.com/vi/Z2pBDGU-YnY/hqdefault.jpg",
+    "source": "UAP DISCLOSURE",
+    "publishedAt": "2026-11-09T18:44:18Z"
   },
   {
     "id": "3b7c1446",
@@ -170,14 +170,14 @@
     "publishedAt": "2026-10-16T13:00:04Z"
   },
   {
-    "id": "85421256",
+    "id": "57f98945",
     "type": "video",
-    "title": "Vetted on whether UFO’s are Aliens, the UAP Gerb Drama &amp; the Psionic Documentary",
-    "description": "In yesterday's livestream, I had the chance to speak with Patrick from Vetted. Follow Vetted on YouTube: ...",
-    "url": "https://www.youtube.com/watch?v=gTpp-mTRcok",
-    "image": "https://i.ytimg.com/vi/gTpp-mTRcok/hqdefault.jpg",
-    "source": "TheSneezingMonkey",
-    "publishedAt": "2026-09-20T19:30:17Z"
+    "title": "80 Years of UFO Crash Retrieval and Reverse Engineering: A Timeline",
+    "description": "A detailed historical timeline of UFO crash retrievals and Legacy Programs. From 1947 to present, a coordinated effort operating ...",
+    "url": "https://www.youtube.com/watch?v=o4czWtSxGig",
+    "image": "https://i.ytimg.com/vi/o4czWtSxGig/hqdefault.jpg",
+    "source": "UAP Gerb",
+    "publishedAt": "2026-09-18T19:16:14Z"
   },
   {
     "id": "52334c6a",
