@@ -10,6 +10,16 @@
     "publishedAt": "2026-10-29T20:43:31Z"
   },
   {
+    "id": "7bd7e20d",
+    "type": "podcast",
+    "title": "What Did Jay Stratton Find in the Shadows?",
+    "description": "In this episode of Need to Know, Bryce Zabel and Richard Dolan take a deep dive into Jay Stratton's new book, Out of the ...",
+    "url": "https://www.youtube.com/watch?v=d6hqLZ-aLRU",
+    "image": "https://i.ytimg.com/vi/d6hqLZ-aLRU/hqdefault.jpg",
+    "source": "Stellar Productions",
+    "publishedAt": "2026-10-19T02:46:56Z"
+  },
+  {
     "id": "5d62351e",
     "type": "podcast",
     "title": "What Should We Tell The Children?",
@@ -18,16 +28,6 @@
     "image": "https://i.ytimg.com/vi/vzLoTaxVmNE/hqdefault.jpg",
     "source": "Stellar Productions",
     "publishedAt": "2026-09-06T15:48:09Z"
-  },
-  {
-    "id": "ffa9b02b",
-    "type": "podcast",
-    "title": "Ross Coulthart Q&amp;A: Skywatcher didn&#39;t disappear — it went government | Reality Check",
-    "description": "If you're ever injured in an accident, you can check out Morgan & Morgan. You can start your claim in just a click without having to ...",
-    "url": "https://www.youtube.com/watch?v=IOZdVCoZ51Q",
-    "image": "https://i.ytimg.com/vi/IOZdVCoZ51Q/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-08-09T12:00:06Z"
   },
   {
     "id": "f7972209",
@@ -60,6 +60,36 @@
     "publishedAt": "2026-11-09T01:00:45Z"
   },
   {
+    "id": "fa1fc280",
+    "type": "podcast",
+    "title": "What If We Find Aliens? (w/ Astrophysicist Adam Frank)",
+    "description": "alienlife #extraterrestrial #astrobiology Are we on the verge of discovering alien life? Astrophysicist and author Adam Frank joins ...",
+    "url": "https://www.youtube.com/watch?v=aQh8QumzMoY",
+    "image": "https://i.ytimg.com/vi/aQh8QumzMoY/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-16T15:00:06Z"
+  },
+  {
+    "id": "bfc8f4ef",
+    "type": "podcast",
+    "title": "Stanton T. Friedman | Cosmic Watergate, Flying Saucers, and the UFO Cover Up",
+    "description": "On this classic episode of Somewhere in the Skies, UFO researchers, journalists, and podcasters join Ryan to honor the late ...",
+    "url": "https://www.youtube.com/watch?v=fX4Sg6DVpRg",
+    "image": "https://i.ytimg.com/vi/fX4Sg6DVpRg/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-13T15:00:06Z"
+  },
+  {
+    "id": "b4aab72e",
+    "type": "podcast",
+    "title": "Love and Saucers | The Bizarre Alien Encounters of David Huggins",
+    "description": "documentary #Aliens #AlienAbduction What happens when a man claims to have spent his entire life in contact with ...",
+    "url": "https://www.youtube.com/watch?v=jRgSddn2xuE",
+    "image": "https://i.ytimg.com/vi/jRgSddn2xuE/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-09T15:00:06Z"
+  },
+  {
     "id": "a47045ac",
     "type": "podcast",
     "title": "Ep 2383: Ben Tejada-Ingram: Hunter X",
@@ -90,6 +120,36 @@
     "publishedAt": "2026-11-10T05:09:22Z"
   },
   {
+    "id": "eafac7ac",
+    "type": "podcast",
+    "title": "Have You Seen Something in the Sky? Tell Me Your Story",
+    "description": "https://highstrangeness202.wixsite.com/mysite Have you witnessed unexplained aerial phenomena? Share your encounter with ...",
+    "url": "https://www.youtube.com/watch?v=_hXR4nzw73o",
+    "image": "https://i.ytimg.com/vi/_hXR4nzw73o/hqdefault.jpg",
+    "source": "High Strangeness",
+    "publishedAt": "2026-11-03T15:30:12Z"
+  },
+  {
+    "id": "f35df76f",
+    "type": "podcast",
+    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
+    "description": "Join me as I pull back the curtain on the 64 paranormal investigation and 50 ufo investigation process here at Backwoods Signal.",
+    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
+    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
+    "source": "Backwoods Signal ",
+    "publishedAt": "2026-07-05T14:36:01Z"
+  },
+  {
+    "id": "a4727c28",
+    "type": "podcast",
+    "title": "A DARKER Truth Behind UFO Disclosure? Missing Scientists, UFO Files &amp; Government Cover-ups",
+    "description": "Payne Lindsey is an investigative filmmaker and podcaster known for hosting hit the true crime series including “Up and ...",
+    "url": "https://www.youtube.com/watch?v=bmJ2Eg9YDK4",
+    "image": "https://i.ytimg.com/vi/bmJ2Eg9YDK4/hqdefault.jpg",
+    "source": "IRONCLAD",
+    "publishedAt": "2026-06-03T21:30:06Z"
+  },
+  {
     "id": "2b098166",
     "type": "podcast",
     "title": "Researcher Discusses Top UFO Cases of All Time - Vinnie Adams | ep. 107",
@@ -118,5 +178,25 @@
     "image": "https://i.ytimg.com/vi/fzXxeguFeGI/hqdefault.jpg",
     "source": "Disclosure Team",
     "publishedAt": "2026-07-30T08:39:47Z"
+  },
+  {
+    "id": "655821e5",
+    "type": "podcast",
+    "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
+    "description": "In this episode of \"Reality Check,\" Ross Coulthart sits down with Dr. Phil McGraw, the psychologist and television host the White ...",
+    "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
+    "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-07-21T21:00:06Z"
+  },
+  {
+    "id": "7b1955c9",
+    "type": "podcast",
+    "title": "UFO Truths Exposed | UFOs: Investigating the Unknown MEGA Episode | National Geographic",
+    "description": "Is there life beyond Planet Earth? In this UFOs: Investigating the Unknown Mega Episode from National Geographic, explore the ...",
+    "url": "https://www.youtube.com/watch?v=dDxYZyMEmUU",
+    "image": "https://i.ytimg.com/vi/dDxYZyMEmUU/hqdefault.jpg",
+    "source": "National Geographic",
+    "publishedAt": "2026-06-27T13:00:25Z"
   }
 ]
