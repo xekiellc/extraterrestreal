@@ -1,9 +1,39 @@
 [
   {
+    "id": "19nh9ekk",
+    "type": "podcast",
+    "title": "Trump and UAP Disclosure: Ross Coulthart says he&#39;s &#39;very confident&#39; the President is being briefed",
+    "description": "Investigative journalist Ross Coulthart states he is 'very confident' President Trump is receiving direct briefings on UAP — a development that could signal the highest-level executive engagement with the phenomenon in decades. If accurate, the chain of custody for UAP secrets now runs directly to the Oval Office.",
+    "url": "https://www.youtube.com/watch?v=dPIg_gR01mE",
+    "image": "https://i.ytimg.com/vi/dPIg_gR01mE/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-11-22T13:00:08Z"
+  },
+  {
+    "id": "pwx4rndn",
+    "type": "podcast",
+    "title": "UAP Top 10 Episode 8 Need to Know",
+    "description": "Journalist Ben Schreckinger and UAP advocate Bryce Zabel confront the documented role of Lockheed Martin in UFO secrecy and the ongoing political battle over recovered non-human materials. The fight over what private defense contractors know — and are hiding — is now central to the disclosure fight.",
+    "url": "https://www.youtube.com/watch?v=Hx_BcESXNME",
+    "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
+    "source": "ANOMALOUS Documentary",
+    "publishedAt": "2026-11-10T15:10:00Z"
+  },
+  {
+    "id": "wsr6bz0w",
+    "type": "podcast",
+    "title": "UAP Top 10 Episode 6 Need to Know",
+    "description": "The week's ten most consequential UAP developments are assessed and ranked, cutting through the noise to identify what actually matters for transparency and accountability. Essential intelligence for anyone tracking the pace of disclosure.",
+    "url": "https://www.youtube.com/watch?v=C84lKJWu01w",
+    "image": "https://i.ytimg.com/vi/C84lKJWu01w/hqdefault.jpg",
+    "source": "ANOMALOUS Documentary",
+    "publishedAt": "2026-10-29T20:43:31Z"
+  },
+  {
     "id": "jhshd117",
     "type": "podcast",
     "title": "What a Cybersecurity Expert Found Investigating UFOs",
-    "description": "A cybersecurity researcher has turned professional investigative tools on the UFO whistleblower community — and found evidence of active digital targeting. The implications for source protection and testimony integrity are serious.",
+    "description": "A cybersecurity researcher has turned investigative tools on the UFO whistleblower community, examining whether sources are being digitally surveilled, compromised, or silenced. The findings have direct implications for the safety and credibility of insiders coming forward.",
     "url": "https://www.youtube.com/watch?v=r17DGbXXml4",
     "image": "https://i.ytimg.com/vi/r17DGbXXml4/hqdefault.jpg",
     "source": "That UFO Podcast",
@@ -13,7 +43,7 @@
     "id": "1ppax3i1",
     "type": "podcast",
     "title": "“Wiped Clean”: Garry Nolan Raises New Skywatcher Questions",
-    "description": "Stanford immunologist Garry Nolan alleges that a computer containing critical Skywatcher program data was wiped before it reached him. The deliberate destruction of UAP evidence is not an accident — it is a pattern.",
+    "description": "Stanford immunologist Garry Nolan reveals that a computer holding critical Skywatcher program data was wiped before it could reach him — raising immediate questions about who had access, who gave the order, and what the data contained. This is not a technical malfunction; it is evidence of active suppression.",
     "url": "https://www.youtube.com/watch?v=0KnE30wEvSo",
     "image": "https://i.ytimg.com/vi/0KnE30wEvSo/hqdefault.jpg",
     "source": "That UFO Podcast",
@@ -23,17 +53,137 @@
     "id": "he60thlm",
     "type": "podcast",
     "title": "Jake Barber: New Job, Same Question - Where’s the UFO Evidence?",
-    "description": "Jake Barber now advises a sitting U.S. Congressman on UAP matters, but his latest public statements raise unresolved questions about claims he made as a whistleblower. Congressional access cuts both ways.",
+    "description": "UAP whistleblower Jake Barber has taken a formal advisory role with Congressman Eric Burlison, but his prior public claims about recovered craft and materials remain unverified and unaddressed. His institutional pivot raises urgent questions about whether disclosure is being managed, delayed, or buried.",
     "url": "https://www.youtube.com/watch?v=NbEvwAB0PHc",
     "image": "https://i.ytimg.com/vi/NbEvwAB0PHc/hqdefault.jpg",
     "source": "That UFO Podcast",
     "publishedAt": "2026-11-18T21:16:33Z"
   },
   {
+    "id": "1up9enzw",
+    "type": "podcast",
+    "title": "Inside the Borrego Triangle: California&#39;s Paranormal Hotspot (SITS CLASSIC)",
+    "description": "California's Borrego Triangle has generated a sustained pattern of unexplained aerial and paranormal activity that local investigators have documented for years. The region represents one of the most concentrated and underreported hotspots of anomalous phenomena in the American Southwest.",
+    "url": "https://www.youtube.com/watch?v=m1qJzhuKWWQ",
+    "image": "https://i.ytimg.com/vi/m1qJzhuKWWQ/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-12-02T15:00:09Z"
+  },
+  {
+    "id": "1gex4o21",
+    "type": "podcast",
+    "title": "GTA 6 Hidden UFOs and Aliens!",
+    "description": "Rockstar Games has embedded UAP and extraterrestrial imagery throughout GTA 6 — reflecting how deeply the phenomenon has penetrated mainstream culture at the precise moment governments are being forced toward transparency. Cultural saturation of this scale is not incidental.",
+    "url": "https://www.youtube.com/watch?v=9q-Q-dPdqO0",
+    "image": "https://i.ytimg.com/vi/9q-Q-dPdqO0/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-23T18:00:08Z"
+  },
+  {
+    "id": "194lsvh1",
+    "type": "podcast",
+    "title": "What If We Find Aliens? (w/ Astrophysicist Adam Frank)",
+    "description": "Astrophysicist Adam Frank examines the scientific and civilizational stakes of a confirmed extraterrestrial discovery, arguing the question is no longer theoretical. The frameworks humanity uses to respond — or fails to build — will define the post-disclosure era.",
+    "url": "https://www.youtube.com/watch?v=aQh8QumzMoY",
+    "image": "https://i.ytimg.com/vi/aQh8QumzMoY/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-16T15:00:06Z"
+  },
+  {
+    "id": "1pn7qjgt",
+    "type": "podcast",
+    "title": "Ep 2391: Rev Michael JS Carter: UFOs/Religion/Spirituality",
+    "description": "Reverend Michael JS Carter brings a theological and spiritual lens to the disclosure moment, examining how organized religion and personal faith will be forced to reckon with confirmed non-human intelligence. The cultural and doctrinal disruption of disclosure extends far beyond politics and science.",
+    "url": "https://www.youtube.com/watch?v=BgSCEGdx7q4",
+    "image": "https://i.ytimg.com/vi/BgSCEGdx7q4/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-03T05:05:52Z"
+  },
+  {
+    "id": "1dcx8y1a",
+    "type": "podcast",
+    "title": "Ep 2389: Anthony M. Beckett: The Mysteries of UFOs",
+    "description": "Anthony M. Beckett presents evidence linking UAP encounters to plasma phenomena, challenging conventional explanations and demanding serious scientific engagement. Understanding the physics of these phenomena is critical to moving disclosure beyond testimony into verifiable evidence.",
+    "url": "https://www.youtube.com/watch?v=VQ6AFglNpGs",
+    "image": "https://i.ytimg.com/vi/VQ6AFglNpGs/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-01T05:16:54Z"
+  },
+  {
+    "id": "y5jlcg15",
+    "type": "podcast",
+    "title": "Ep 2388: Jimmy Church: The Tranche 8 UFO Files!",
+    "description": "Host Jimmy Church delivers a detailed breakdown of Tranche 8, the latest batch of declassified U.S. government UFO files, identifying what has been released, what remains redacted, and what the omissions reveal. Each tranche is a negotiation — what is withheld is as significant as what is disclosed.",
+    "url": "https://www.youtube.com/watch?v=LtV-mdcUDbo",
+    "image": "https://i.ytimg.com/vi/LtV-mdcUDbo/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-11-26T05:00:14Z"
+  },
+  {
+    "id": "9beqv6q6",
+    "type": "podcast",
+    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
+    "description": "A systematic, documented investigative methodology for UAP and paranormal field research is laid out in full — covering evidence collection, verification protocols, and case assessment across dozens of active investigations. Rigorous field methodology is the foundation that separates credible research from noise.",
+    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
+    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
+    "source": "Backwoods Signal ",
+    "publishedAt": "2026-07-05T14:36:01Z"
+  },
+  {
+    "id": "1tur5gws",
+    "type": "podcast",
+    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
+    "description": "Investigative podcaster Payne Lindsey examines alien encounter cases, cattle mutilation evidence, and the broader paranormal landscape that consistently intersects with UAP phenomena. The pattern of physical evidence left behind in these cases demands forensic attention, not dismissal.",
+    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
+    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
+    "source": "Ninjas Are Butterflies ",
+    "publishedAt": "2026-02-06T11:00:02Z"
+  },
+  {
+    "id": "46gji1ns",
+    "type": "podcast",
+    "title": "Indrid Cold, Mothman, and Appalachian high-Strange - Oddity Shop",
+    "description": "The Mothman encounters of Point Pleasant and the contact claims of Woody Derenberger are examined alongside the mysterious figure known as Indrid Cold — a cluster of high-strangeness events concentrated in Appalachia that preceded the Silver Bridge collapse. These cases remain among the most documented and unexplained in American UAP history.",
+    "url": "https://www.youtube.com/watch?v=BIH_ZvgPRv8",
+    "image": "https://i.ytimg.com/vi/BIH_ZvgPRv8/hqdefault.jpg",
+    "source": "Oddity Shop Podcast",
+    "publishedAt": "2024-01-13T15:34:46Z"
+  },
+  {
+    "id": "f5v4d51k",
+    "type": "podcast",
+    "title": "Researcher Discusses Top UFO Cases of All Time - Vinnie Adams | ep. 107",
+    "description": "Researcher Vinnie Adams methodically assesses the strongest UAP cases in the historical record, applying consistent evidentiary standards to separate credible encounters from noise. Building a defensible canon of best-evidenced cases is essential groundwork for any serious disclosure argument.",
+    "url": "https://www.youtube.com/watch?v=dhayjLhr0eA",
+    "image": "https://i.ytimg.com/vi/dhayjLhr0eA/hqdefault.jpg",
+    "source": "Area52",
+    "publishedAt": "2026-11-13T17:00:25Z"
+  },
+  {
+    "id": "q1pweb11",
+    "type": "podcast",
+    "title": "The UFO Conversation - Chris Ramsay",
+    "description": "Chris Ramsay, whose platform has made UAP evidence accessible to millions, discusses the current state of the phenomenon, the credibility of key cases, and the shifting dynamics of public and governmental acknowledgment. Mainstream amplification of UAP research is now a force multiplier for disclosure.",
+    "url": "https://www.youtube.com/watch?v=fzXxeguFeGI",
+    "image": "https://i.ytimg.com/vi/fzXxeguFeGI/hqdefault.jpg",
+    "source": "Disclosure Team",
+    "publishedAt": "2026-07-30T08:39:47Z"
+  },
+  {
+    "id": "lscdmpmq",
+    "type": "podcast",
+    "title": "Episode #1 - British UFO Cases, The Calvine Photo, Orbs &amp; Disclosure | Chat With Vinnie Adams",
+    "description": "UAP researcher Vinnie Adams opens with British cases — including the suppressed Calvine photograph, one of the most compelling pieces of physical UAP evidence ever captured — alongside the accelerating global disclosure conversation. The UK's documented history of UAP concealment mirrors and intersects with American secrecy operations.",
+    "url": "https://www.youtube.com/watch?v=0mVqWzvslUo",
+    "image": "https://i.ytimg.com/vi/0mVqWzvslUo/hqdefault.jpg",
+    "source": "Search With Sean",
+    "publishedAt": "2026-10-05T22:02:42Z"
+  },
+  {
     "id": "nkbxate9",
     "type": "podcast",
     "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
-    "description": "The White House granted television host Dr. Phil McGraw access to UAP files ahead of public release — a revealing choice that signals how the government is managing the narrative around disclosure. Ross Coulthart debriefs him on what he actually saw.",
+    "description": "Dr. Phil McGraw received privileged access to UAP files before public release and sat down with Ross Coulthart to detail what he read — including what the documents confirm, what they omit, and what their release signals about the current pace of institutional disclosure. A credentialed outsider with direct file access is a significant development.",
     "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
     "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
     "source": "NewsNation",
@@ -43,20 +193,10 @@
     "id": "1envk971",
     "type": "podcast",
     "title": "The Age of Disclosure: Who Actually Controls the UAP Secrets? | w/ Dan Farah | SSHQ",
-    "description": "The UAP secret has never been controlled by elected officials — and producer Dan Farah makes the case that unacknowledged private contractors, not government agencies, hold the critical access. That distinction is the central obstacle to congressional disclosure.",
+    "description": "Dan Farah and the SSHQ team interrogate the central unresolved question of the disclosure era: which entities — government, military, private contractors, or unknown programs — actually hold control over UAP secrets and recovered materials. Without identifying the true custodians of this information, meaningful disclosure remains structurally impossible.",
     "url": "https://www.youtube.com/watch?v=MWM5AtR3n9o",
     "image": "https://i.ytimg.com/vi/MWM5AtR3n9o/hqdefault.jpg",
     "source": "VICE News",
     "publishedAt": "2026-06-18T18:46:34Z"
-  },
-  {
-    "id": "60pqgi1s",
-    "type": "podcast",
-    "title": "Steven Spielberg on the Real Life Evidence That Inspired &#39;Disclosure Day&#39;",
-    "description": "Steven Spielberg has returned to extraterrestrial film with 'Disclosure Day' — and credits specific, real-world evidence as the foundation for the project. When one of Hollywood's most credible voices cites the evidence publicly, the cultural moment for disclosure shifts.",
-    "url": "https://www.youtube.com/watch?v=s4Q0NHp-f_s",
-    "image": "https://i.ytimg.com/vi/s4Q0NHp-f_s/hqdefault.jpg",
-    "source": "The New York Times",
-    "publishedAt": "2026-06-14T13:00:32Z"
   }
 ]
