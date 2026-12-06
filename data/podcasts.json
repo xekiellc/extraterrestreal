@@ -1,9 +1,39 @@
 [
   {
+    "id": "19nh9ekk",
+    "type": "podcast",
+    "title": "Trump and UAP Disclosure: Ross Coulthart says he&#39;s &#39;very confident&#39; the President is being briefed",
+    "description": "Investigative journalist Ross Coulthart states he is 'very confident' President Trump is receiving direct UAP briefings. If accurate, this represents the highest-level executive engagement with the disclosure process in modern history.",
+    "url": "https://www.youtube.com/watch?v=dPIg_gR01mE",
+    "image": "https://i.ytimg.com/vi/dPIg_gR01mE/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-11-22T13:00:08Z"
+  },
+  {
+    "id": "pwx4rndn",
+    "type": "podcast",
+    "title": "UAP Top 10 Episode 8 Need to Know",
+    "description": "Bryce Zabel and Ben Schreckinger dissect UFO secrecy and Lockheed Martin's role in recovered materials programs. The fight over what defense contractors know — and who controls that knowledge — is central to the stalled disclosure process.",
+    "url": "https://www.youtube.com/watch?v=Hx_BcESXNME",
+    "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
+    "source": "ANOMALOUS Documentary",
+    "publishedAt": "2026-11-10T15:10:00Z"
+  },
+  {
+    "id": "wsr6bz0w",
+    "type": "podcast",
+    "title": "UAP Top 10 Episode 6 Need to Know",
+    "description": "The week's most consequential UAP developments are ranked and analyzed in disciplined, intelligence-style format. Cutting through noise to identify what actually moves the disclosure needle.",
+    "url": "https://www.youtube.com/watch?v=C84lKJWu01w",
+    "image": "https://i.ytimg.com/vi/C84lKJWu01w/hqdefault.jpg",
+    "source": "ANOMALOUS Documentary",
+    "publishedAt": "2026-10-29T20:43:31Z"
+  },
+  {
     "id": "1ebyej5p",
     "type": "podcast",
     "title": "Pentagon UFO Report Explained: UAP Media UK with Andy McGrillen &amp; Graeme Rendall",
-    "description": "UAP Media UK analysts Andy McGrillen and Graeme Rendall dissect what the Pentagon's UFO report actually reveals — and what it deliberately omits. The language of official disclosure is being parsed in real time, and the gaps are as significant as the admissions.",
+    "description": "UAP Media UK's Andy McGrillen and Graeme Rendall break down what the Pentagon's latest UFO report actually reveals — and what it deliberately obscures. Official language matters: every word chosen is a decision about what the public is permitted to know.",
     "url": "https://www.youtube.com/watch?v=jmYf9bgaDbw",
     "image": "https://i.ytimg.com/vi/jmYf9bgaDbw/hqdefault.jpg",
     "source": "Pursuit Of The Paranormal Podcast",
@@ -13,7 +43,7 @@
     "id": "jhshd117",
     "type": "podcast",
     "title": "What a Cybersecurity Expert Found Investigating UFOs",
-    "description": "A cybersecurity researcher has turned investigative tools on the UFO disclosure community itself, examining whether whistleblowers are being actively surveilled and compromised. The findings reframe witness credibility not as a question of belief, but of verifiable operational security.",
+    "description": "A cybersecurity researcher has turned professional investigative tools toward UFO whistleblowers, examining whether they are being surveilled, targeted, or silenced. Digital forensics is now entering the disclosure arena as a critical evidentiary discipline.",
     "url": "https://www.youtube.com/watch?v=r17DGbXXml4",
     "image": "https://i.ytimg.com/vi/r17DGbXXml4/hqdefault.jpg",
     "source": "That UFO Podcast",
@@ -23,10 +53,150 @@
     "id": "1ppax3i1",
     "type": "podcast",
     "title": "“Wiped Clean”: Garry Nolan Raises New Skywatcher Questions",
-    "description": "Stanford immunologist Garry Nolan reports that a hard drive containing Skywatcher program data was wiped before it reached him — raising direct questions about evidence destruction in an active research chain. If corroborated, this represents a concrete instance of data suppression targeting credentialed scientific inquiry.",
+    "description": "Stanford immunologist Garry Nolan reveals that a computer holding critical Skywatcher program data was wiped before it reached him for analysis. The destruction of UAP-related data is a direct obstruction of independent scientific investigation.",
     "url": "https://www.youtube.com/watch?v=0KnE30wEvSo",
     "image": "https://i.ytimg.com/vi/0KnE30wEvSo/hqdefault.jpg",
     "source": "That UFO Podcast",
     "publishedAt": "2026-11-23T22:33:56Z"
+  },
+  {
+    "id": "1gex4o21",
+    "type": "podcast",
+    "title": "GTA 6 Hidden UFOs and Aliens!",
+    "description": "GTA 6 embeds UFO and alien content throughout its open world, reflecting how thoroughly extraterrestrial phenomena have penetrated mainstream culture. What governments deny, the entertainment industry normalizes.",
+    "url": "https://www.youtube.com/watch?v=9q-Q-dPdqO0",
+    "image": "https://i.ytimg.com/vi/9q-Q-dPdqO0/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-23T18:00:08Z"
+  },
+  {
+    "id": "194lsvh1",
+    "type": "podcast",
+    "title": "What If We Find Aliens? (w/ Astrophysicist Adam Frank)",
+    "description": "Astrophysicist Adam Frank examines the scientific and civilizational implications of a confirmed alien life discovery. The question is no longer speculative — detection frameworks are operational and the institutional response plan remains dangerously underdeveloped.",
+    "url": "https://www.youtube.com/watch?v=aQh8QumzMoY",
+    "image": "https://i.ytimg.com/vi/aQh8QumzMoY/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-16T15:00:06Z"
+  },
+  {
+    "id": "14cy67ui",
+    "type": "podcast",
+    "title": "Stanton T. Friedman | Cosmic Watergate, Flying Saucers, and the UFO Cover Up",
+    "description": "A tribute to the late nuclear physicist and UFO researcher Stanton Friedman, who spent decades documenting what he called a Cosmic Watergate — a systematic government suppression of confirmed extraterrestrial contact. His evidentiary case has never been formally refuted.",
+    "url": "https://www.youtube.com/watch?v=fX4Sg6DVpRg",
+    "image": "https://i.ytimg.com/vi/fX4Sg6DVpRg/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-11-13T15:00:06Z"
+  },
+  {
+    "id": "1pn7qjgt",
+    "type": "podcast",
+    "title": "Ep 2391: Rev Michael JS Carter: UFOs/Religion/Spirituality",
+    "description": "Reverend Michael JS Carter examines the collision between UAP disclosure and religious institutions, arguing that confirmed non-human contact carries profound and unavoidable theological consequences. Faith communities are largely unprepared for what disclosure will demand of them.",
+    "url": "https://www.youtube.com/watch?v=BgSCEGdx7q4",
+    "image": "https://i.ytimg.com/vi/BgSCEGdx7q4/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-03T05:05:52Z"
+  },
+  {
+    "id": "1dcx8y1a",
+    "type": "podcast",
+    "title": "Ep 2389: Anthony M. Beckett: The Mysteries of UFOs",
+    "description": "Anthony M. Beckett investigates plasma phenomena as a framework for understanding UAP behavior, challenging both conventional physics and the assumption that all anomalous craft are of solid, manufactured origin. The science of disclosure is still being built.",
+    "url": "https://www.youtube.com/watch?v=VQ6AFglNpGs",
+    "image": "https://i.ytimg.com/vi/VQ6AFglNpGs/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-01T05:16:54Z"
+  },
+  {
+    "id": "y5jlcg15",
+    "type": "podcast",
+    "title": "Ep 2388: Jimmy Church: The Tranche 8 UFO Files!",
+    "description": "Jimmy Church provides a detailed breakdown of Tranche 8 — the latest batch of declassified US government UFO files. Each new tranche advances the documentary record of what the national security apparatus has known and concealed.",
+    "url": "https://www.youtube.com/watch?v=LtV-mdcUDbo",
+    "image": "https://i.ytimg.com/vi/LtV-mdcUDbo/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-11-26T05:00:14Z"
+  },
+  {
+    "id": "9beqv6q6",
+    "type": "podcast",
+    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
+    "description": "A structured, methodology-driven walkthrough of how serious paranormal and UAP field investigations are conducted, from initial report to evidence assessment. Rigorous investigative process is what separates signal from noise in this field.",
+    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
+    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
+    "source": "Backwoods Signal ",
+    "publishedAt": "2026-07-05T14:36:01Z"
+  },
+  {
+    "id": "1tur5gws",
+    "type": "podcast",
+    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
+    "description": "Payne Lindsey of High Strange investigates alien encounters, animal mutilations, and high-strangeness events that official agencies have never adequately explained. The pattern across cases points to something systematic, not anecdotal.",
+    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
+    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
+    "source": "Ninjas Are Butterflies ",
+    "publishedAt": "2026-02-06T11:00:02Z"
+  },
+  {
+    "id": "46gji1ns",
+    "type": "podcast",
+    "title": "Indrid Cold, Mothman, and Appalachian high-Strange - Oddity Shop",
+    "description": "The Mothman encounters and Woody Derenberger's contact with the entity known as Indrid Cold represent some of Appalachia's most thoroughly documented high-strangeness cases. These events predate the modern UAP era and complicate any purely mechanical explanation for non-human intelligence.",
+    "url": "https://www.youtube.com/watch?v=BIH_ZvgPRv8",
+    "image": "https://i.ytimg.com/vi/BIH_ZvgPRv8/hqdefault.jpg",
+    "source": "Oddity Shop Podcast",
+    "publishedAt": "2024-01-13T15:34:46Z"
+  },
+  {
+    "id": "f5v4d51k",
+    "type": "podcast",
+    "title": "Researcher Discusses Top UFO Cases of All Time - Vinnie Adams | ep. 107",
+    "description": "Researcher Vinnie Adams ranks and analyzes the most evidentially significant UFO cases on record, building the cumulative factual foundation that disclosure arguments depend on. The best cases have never been explained — and officially, they remain open.",
+    "url": "https://www.youtube.com/watch?v=dhayjLhr0eA",
+    "image": "https://i.ytimg.com/vi/dhayjLhr0eA/hqdefault.jpg",
+    "source": "Area52",
+    "publishedAt": "2026-11-13T17:00:25Z"
+  },
+  {
+    "id": "lscdmpmq",
+    "type": "podcast",
+    "title": "Episode #1 - British UFO Cases, The Calvine Photo, Orbs &amp; Disclosure | Chat With Vinnie Adams",
+    "description": "Vinnie Adams opens the Beyond podcast with a deep examination of British UAP cases and the suppressed Calvine photograph — one of the most compelling pieces of physical UAP evidence ever captured and subsequently buried by the UK Ministry of Defence.",
+    "url": "https://www.youtube.com/watch?v=0mVqWzvslUo",
+    "image": "https://i.ytimg.com/vi/0mVqWzvslUo/hqdefault.jpg",
+    "source": "Search With Sean",
+    "publishedAt": "2026-10-05T22:02:42Z"
+  },
+  {
+    "id": "q1pweb11",
+    "type": "podcast",
+    "title": "The UFO Conversation - Chris Ramsay",
+    "description": "Area 52 host Chris Ramsay joins Vinnie Adams to map the current UAP landscape, connecting investigative threads across cases, sources, and ongoing government disclosures. Independent media is now carrying the investigative weight that institutional journalism has largely abandoned.",
+    "url": "https://www.youtube.com/watch?v=fzXxeguFeGI",
+    "image": "https://i.ytimg.com/vi/fzXxeguFeGI/hqdefault.jpg",
+    "source": "Disclosure Team",
+    "publishedAt": "2026-07-30T08:39:47Z"
+  },
+  {
+    "id": "19kjkdnk",
+    "type": "podcast",
+    "title": "Hier geht etwas vor sich – keiner weiß, was (UFO-Experte)",
+    "description": "German UFO researcher Robert Fleischer, who has interviewed whistleblowers, fighter pilots, and military witnesses, delivers a stark assessment: something is happening in restricted airspace and no official explanation has been provided. The information blackout is international.",
+    "url": "https://www.youtube.com/watch?v=Feuyd0BHKEQ",
+    "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
+    "source": "{ungeskriptet} by Ben",
+    "publishedAt": "2026-10-21T16:00:23Z"
+  },
+  {
+    "id": "14c9vsrl",
+    "type": "podcast",
+    "title": "UFO Cover-Up Analyst: The Secret Alien Programs Nobody Is Talking About! | Eric Weinstein",
+    "description": "Mathematician and intellectual Eric Weinstein argues that secret non-human intelligence programs represent an existential accountability failure, with leadership operating outside democratic oversight while a global reckoning approaches. The secrecy infrastructure protecting these programs is the central crisis.",
+    "url": "https://www.youtube.com/watch?v=IkhmdTqSvJw",
+    "image": "https://i.ytimg.com/vi/IkhmdTqSvJw/hqdefault.jpg",
+    "source": "The Diary Of A CEO",
+    "publishedAt": "2026-10-12T07:00:32Z"
   }
 ]
