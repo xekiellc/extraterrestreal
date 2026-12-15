@@ -10,16 +10,6 @@
     "publishedAt": "2026-11-22T13:00:08Z"
   },
   {
-    "id": "zlmpjzon",
-    "type": "podcast",
-    "title": "The UFO summoning experiment: What Ross Coulthart witnessed in Australia | Reality Check",
-    "description": "Investigative journalist Ross Coulthart documents evidence that human consciousness may directly facilitate UAP manifestation, challenging conventional assumptions about the nature of contact and intelligence behind these phenomena.",
-    "url": "https://www.youtube.com/watch?v=DttajyxHFN4",
-    "image": "https://i.ytimg.com/vi/DttajyxHFN4/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-11-17T22:00:11Z"
-  },
-  {
     "id": "pwx4rndn",
     "type": "podcast",
     "title": "UAP Top 10 Episode 8 Need to Know",
@@ -28,6 +18,16 @@
     "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
     "source": "ANOMALOUS Documentary",
     "publishedAt": "2026-11-10T15:10:00Z"
+  },
+  {
+    "id": "wsr6bz0w",
+    "type": "podcast",
+    "title": "UAP Top 10 Episode 6 Need to Know",
+    "description": "Weekly briefing on the most significant UAP incidents and disclosure developments. Essential situational awareness for tracking the accelerating public acknowledgment of non-human intelligence.",
+    "url": "https://www.youtube.com/watch?v=C84lKJWu01w",
+    "image": "https://i.ytimg.com/vi/C84lKJWu01w/hqdefault.jpg",
+    "source": "ANOMALOUS Documentary",
+    "publishedAt": "2026-10-29T20:43:31Z"
   },
   {
     "id": "1m8n7h6r",
@@ -50,14 +50,14 @@
     "publishedAt": "2026-12-06T18:00:14Z"
   },
   {
-    "id": "1ebyej5p",
+    "id": "1lhr1ke2",
     "type": "podcast",
-    "title": "Pentagon UFO Report Explained: UAP Media UK with Andy McGrillen &amp; Graeme Rendall",
-    "description": "Pentagon's latest UFO report decoded by UAP Media UK researchers: separating official language from substantive admissions about non-human vehicle technology. This analysis reveals what Washington is finally acknowledging versus what remains classified.",
-    "url": "https://www.youtube.com/watch?v=jmYf9bgaDbw",
-    "image": "https://i.ytimg.com/vi/jmYf9bgaDbw/hqdefault.jpg",
-    "source": "Pursuit Of The Paranormal Podcast",
-    "publishedAt": "2026-11-29T15:23:14Z"
+    "title": "Dr. Jacques Vallée&#39;s scary theory about Aliens &amp; AI: &quot;They may replace us.&quot; - Psicoactivo Live #85",
+    "description": "Dr. Jacques Vallée presents evidence that extraterrestrial intelligence may be developing artificial intelligence as a replacement mechanism—a scenario with profound implications for human civilization. High-level analysis from a founding figure in UAP research.",
+    "url": "https://www.youtube.com/watch?v=b5fN4Evd5ik",
+    "image": "https://i.ytimg.com/vi/b5fN4Evd5ik/hqdefault.jpg",
+    "source": "Psicoactivo Podcast",
+    "publishedAt": "2026-11-30T22:03:59Z"
   },
   {
     "id": "wfph94ya",
@@ -190,13 +190,13 @@
     "publishedAt": "2026-11-24T14:00:00Z"
   },
   {
-    "id": "nkbxate9",
+    "id": "19kjkdnk",
     "type": "podcast",
-    "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
-    "description": "Dr. Phil McGraw accessed classified UAP files before public release and discusses what the evidence actually shows. His testimony from the inside demonstrates the gap between classified reality and official public statements.",
-    "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
-    "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-07-21T21:00:06Z"
+    "title": "Hier geht etwas vor sich – keiner weiß, was (UFO-Experte)",
+    "description": "UFO expert Robert Fleischer presents direct testimony from military pilots, defense witnesses, and credible whistleblowers documenting unexplained aerial phenomena over sensitive installations. Ground-truth intelligence that governments have systematically concealed.",
+    "url": "https://www.youtube.com/watch?v=Feuyd0BHKEQ",
+    "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
+    "source": "{ungeskriptet} by Ben",
+    "publishedAt": "2026-10-21T16:00:23Z"
   }
 ]
