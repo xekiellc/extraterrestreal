@@ -10,16 +10,6 @@
     "publishedAt": "2026-11-22T13:00:08Z"
   },
   {
-    "id": "zlmpjzon",
-    "type": "podcast",
-    "title": "The UFO summoning experiment: What Ross Coulthart witnessed in Australia | Reality Check",
-    "description": "Investigative journalist Ross Coulthart documents evidence that human consciousness may directly interface with UAP phenomena, challenging conventional materialist assumptions about the nature of these objects. The implications suggest UAPs respond to intentional human contact, fundamentally altering understanding of human-extraterrestrial interaction protocols.",
-    "url": "https://www.youtube.com/watch?v=DttajyxHFN4",
-    "image": "https://i.ytimg.com/vi/DttajyxHFN4/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-11-17T22:00:11Z"
-  },
-  {
     "id": "pwx4rndn",
     "type": "podcast",
     "title": "UAP Top 10 Episode 8 Need to Know",
@@ -28,6 +18,16 @@
     "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
     "source": "ANOMALOUS Documentary",
     "publishedAt": "2026-11-10T15:10:00Z"
+  },
+  {
+    "id": "wsr6bz0w",
+    "type": "podcast",
+    "title": "UAP Top 10 Episode 6 Need to Know",
+    "description": "Weekly compilation of the most significant UAP incidents and developments shaping the disclosure narrative. Essential tracking of emerging evidence and official acknowledgments.",
+    "url": "https://www.youtube.com/watch?v=C84lKJWu01w",
+    "image": "https://i.ytimg.com/vi/C84lKJWu01w/hqdefault.jpg",
+    "source": "ANOMALOUS Documentary",
+    "publishedAt": "2026-10-29T20:43:31Z"
   },
   {
     "id": "1m8n7h6r",
@@ -90,6 +90,16 @@
     "publishedAt": "2026-12-11T15:00:09Z"
   },
   {
+    "id": "9g9wouag",
+    "type": "podcast",
+    "title": "Greg Goins: UFOs and the Pentagon",
+    "description": "Government transparency advocate and UFO/UAP researcher Greg Goins exposes Pentagon's historical suppression of extraterrestrial contact evidence. Direct examination of institutional resistance to disclosure.",
+    "url": "https://www.youtube.com/watch?v=gRMQcqz7T2k",
+    "image": "https://i.ytimg.com/vi/gRMQcqz7T2k/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-14T19:25:43Z"
+  },
+  {
     "id": "13k9gge1",
     "type": "podcast",
     "title": "WHAT DOES HE KNOW?",
@@ -108,16 +118,6 @@
     "image": "https://i.ytimg.com/vi/2VOikvlydfs/hqdefault.jpg",
     "source": "FADE TO BLACK Radio",
     "publishedAt": "2026-12-10T05:09:29Z"
-  },
-  {
-    "id": "64bdfb1t",
-    "type": "podcast",
-    "title": "Ep 2394: Rich Hoffman: SCU: The Science of UFOs",
-    "description": "Veteran researcher Rich Hoffman presents scientific frameworks for UAP analysis that challenge the military-academic blackout on data. This conversation bridges the credibility gap between witness evidence and institutional recognition.",
-    "url": "https://www.youtube.com/watch?v=exf_7ITYosY",
-    "image": "https://i.ytimg.com/vi/exf_7ITYosY/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-09T05:06:55Z"
   },
   {
     "id": "9beqv6q6",
@@ -160,6 +160,16 @@
     "publishedAt": "2026-12-10T05:00:04Z"
   },
   {
+    "id": "j6hoic4k",
+    "type": "podcast",
+    "title": "Disclosure will reveal the mysteries of all alien races - Vinnie Adams | ep. 107",
+    "description": "Vindication of multiple extraterrestrial species presence through imminent disclosure; classified contact protocols reveal diverse alien civilizations long concealed from public knowledge. The full taxonomy of Earth's cosmic neighbors is about to surface.",
+    "url": "https://www.youtube.com/watch?v=aOt1eBymiII",
+    "image": "https://i.ytimg.com/vi/aOt1eBymiII/hqdefault.jpg",
+    "source": "Area52 Clips",
+    "publishedAt": "2026-12-08T21:45:20Z"
+  },
+  {
     "id": "1q348tu1",
     "type": "podcast",
     "title": "UFO Disclosure: Richard Dolan on Who Controls the Secrets and Why",
@@ -168,16 +178,6 @@
     "image": "https://i.ytimg.com/vi/mR_vbKaikzQ/hqdefault.jpg",
     "source": "The Good Trouble Show with Matt Ford",
     "publishedAt": "2026-12-07T10:48:56Z"
-  },
-  {
-    "id": "f5v4d51k",
-    "type": "podcast",
-    "title": "Researcher Discusses Top UFO Cases of All Time - Vinnie Adams | ep. 107",
-    "description": "Top historical UFO cases demonstrate patterns of witness credibility, physical evidence, and official denial that persist across decades. This continuity proves systematic concealment, not lack of data.",
-    "url": "https://www.youtube.com/watch?v=dhayjLhr0eA",
-    "image": "https://i.ytimg.com/vi/dhayjLhr0eA/hqdefault.jpg",
-    "source": "Area52",
-    "publishedAt": "2026-11-13T17:00:25Z"
   },
   {
     "id": "foopyij0",
