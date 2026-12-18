@@ -130,6 +130,16 @@
     "publishedAt": "2026-12-14T15:10:17Z"
   },
   {
+    "id": "7xr7a9e0",
+    "type": "news",
+    "title": "Pentagon’s Ninth UAP File Release Includes 2006 Email Claiming Alien Body Recovered Near Minot Air Force Base",
+    "description": "Pentagon's ninth UAP file release contains a 2006 email reporting alleged recovery of non-human biological material at Minot Air Force Base, adding fresh documentary evidence to decades of suppressed incident reports. The emergence of internal correspondence corroborates longstanding accounts of retrieval operations at nuclear weapons facilities.",
+    "url": "https://www.naturalnews.com/2026-12-17-pentagon-file-release-email-alien-body-recovered.html",
+    "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/uap-declassified-files-alien-body-recovery-claim-minot-air-force-base-8059-13760a1d-original.jpg",
+    "source": "Naturalnews.com",
+    "publishedAt": "2026-12-17T06:00:00Z"
+  },
+  {
     "id": "punmfs3e",
     "type": "news",
     "title": "Pentagon Releases Dozens Of New UFO Files, Including Audio Recordings Related To Mysterious 1952 Washington, D.C., Sightings",
@@ -150,16 +160,6 @@
     "publishedAt": "2026-12-11T16:09:21Z"
   },
   {
-    "id": "115xwvqe",
-    "type": "news",
-    "title": "'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files",
-    "description": "Forty newly declassified Pentagon UAP files include three previously unseen military videos from the Middle East and a radar-confirmed track of an unidentified object traveling 1,650 mph over the western United States. These are not anomalies — they are data points in a consistent pattern of non-human performance characteristics.",
-    "url": "https://www.foxnews.com/us/flying-saucers-1650-mph-radar-track-skinwalker-ranch-troops-10-wild-finds-unsealed-ufo-files",
-    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/UFO-Files-003.jpg",
-    "source": "Fox News",
-    "publishedAt": "2026-11-28T11:00:33Z"
-  },
-  {
     "id": "rx57bz1q",
     "type": "news",
     "title": "I've studied alien encounters for 50 years. This is what a respected RAF pilot said to me after he saw a disc-shaped UFO... and why I believe the truth is out there",
@@ -170,13 +170,13 @@
     "publishedAt": "2026-12-06T01:04:39Z"
   },
   {
-    "id": "1fjh5bie",
+    "id": "115xwvqe",
     "type": "news",
-    "title": "UFOs Could Be Hiding in Oceans, Retired Navy Admiral Says",
-    "description": "Retired U.S. Navy Rear Admiral Tim Gallaudet, with 32 years of active service, is publicly stating that UAPs may be using Earth's deep oceans as concealment and staging areas — a domain even less monitored than restricted airspace. The convergence of transmedium UAP behavior reports with testimony from flag-rank officers demands immediate investigation of undersea environments.",
-    "url": "https://www.naturalnews.com/2026-11-17-ufos-could-be-hiding-in-oceans.html",
-    "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/ufos-underwater-alien-base-tim-gallaudet-6472-fcfde6c0-original.jpg",
-    "source": "Naturalnews.com",
-    "publishedAt": "2026-11-17T06:00:00Z"
+    "title": "'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files",
+    "description": "Forty newly declassified Pentagon UAP files include three previously unseen military videos from the Middle East and a radar-confirmed track of an unidentified object traveling 1,650 mph over the western United States. These are not anomalies — they are data points in a consistent pattern of non-human performance characteristics.",
+    "url": "https://www.foxnews.com/us/flying-saucers-1650-mph-radar-track-skinwalker-ranch-troops-10-wild-finds-unsealed-ufo-files",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/UFO-Files-003.jpg",
+    "source": "Fox News",
+    "publishedAt": "2026-11-28T11:00:33Z"
   }
 ]
