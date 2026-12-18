@@ -1,5 +1,35 @@
 [
   {
+    "id": "19nh9ekk",
+    "type": "podcast",
+    "title": "Trump and UAP Disclosure: Ross Coulthart says he&#39;s &#39;very confident&#39; the President is being briefed",
+    "description": "Investigative journalist Ross Coulthart reports high confidence that President Trump is receiving classified UAP briefings, signaling potential movement toward executive-level disclosure action.",
+    "url": "https://www.youtube.com/watch?v=dPIg_gR01mE",
+    "image": "https://i.ytimg.com/vi/dPIg_gR01mE/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-11-22T13:00:08Z"
+  },
+  {
+    "id": "pwx4rndn",
+    "type": "podcast",
+    "title": "UAP Top 10 Episode 8 Need to Know",
+    "description": "Bryce Zabel and Ben Schreckinger expose the intersection of UFO secrecy, Lockheed Martin's classified programs, and institutional resistance to transparency on recovered materials.",
+    "url": "https://www.youtube.com/watch?v=Hx_BcESXNME",
+    "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
+    "source": "ANOMALOUS Documentary",
+    "publishedAt": "2026-11-10T15:10:00Z"
+  },
+  {
+    "id": "wsr6bz0w",
+    "type": "podcast",
+    "title": "UAP Top 10 Episode 6 Need to Know",
+    "description": "Weekly roundup of the most significant UAP developments, tracking emerging evidence and institutional responses to disclosure pressure.",
+    "url": "https://www.youtube.com/watch?v=C84lKJWu01w",
+    "image": "https://i.ytimg.com/vi/C84lKJWu01w/hqdefault.jpg",
+    "source": "ANOMALOUS Documentary",
+    "publishedAt": "2026-10-29T20:43:31Z"
+  },
+  {
     "id": "1bej5ftj",
     "type": "podcast",
     "title": "The Varginha Incident: Witness Accounts and the Search for Evidence",
@@ -30,6 +60,96 @@
     "publishedAt": "2026-12-06T18:00:14Z"
   },
   {
+    "id": "1xycedn1",
+    "type": "podcast",
+    "title": "Silent Night, Strange Lights: Eight Christmas Day UFO Mysteries",
+    "description": "Eight documented Christmas Day UFO incidents reveal patterns of anomalous activity during high-visibility periods, suggesting deliberate surveillance or intelligence gathering.",
+    "url": "https://www.youtube.com/watch?v=js2gifjw-m0",
+    "image": "https://i.ytimg.com/vi/js2gifjw-m0/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-12-17T21:12:09Z"
+  },
+  {
+    "id": "wfph94ya",
+    "type": "podcast",
+    "title": "Australia&#39;s Hidden UFO Secrets with Violeta M. Bagia",
+    "description": "Australian researcher Violeta M. Bagia documents the continent's suppressed UFO encounter history, challenging government secrecy narratives and exposing coordinated international disclosure blackouts.",
+    "url": "https://www.youtube.com/watch?v=Yl-9zOXJq_U",
+    "image": "https://i.ytimg.com/vi/Yl-9zOXJq_U/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-12-14T16:00:10Z"
+  },
+  {
+    "id": "1y7sgz7i",
+    "type": "podcast",
+    "title": "DOOMSDAY for Disclosure: Explosive Accusations, Whistleblower Drama &amp; Government Secrets Revealed",
+    "description": "Whistleblower testimonies and documented government secrets converge to expose systemic obstruction of UAP disclosure and institutional accountability mechanisms.",
+    "url": "https://www.youtube.com/watch?v=awSJKphRzV4",
+    "image": "https://i.ytimg.com/vi/awSJKphRzV4/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-12-13T23:13:41Z"
+  },
+  {
+    "id": "1x63iuh1",
+    "type": "podcast",
+    "title": "A GLITCH IN TIME?",
+    "description": "Investigation into temporal anomalies associated with UAP encounters and their implications for understanding non-human intelligence operational capabilities.",
+    "url": "https://www.youtube.com/watch?v=UNS5wnjCyaY",
+    "image": "https://i.ytimg.com/vi/UNS5wnjCyaY/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-17T18:41:19Z"
+  },
+  {
+    "id": "9g9wouag",
+    "type": "podcast",
+    "title": "Greg Goins: UFOs and the Pentagon",
+    "description": "Pentagon transparency advocate Greg Goins presents evidence of institutional UAP knowledge and details the government's systematic compartmentalization strategy.",
+    "url": "https://www.youtube.com/watch?v=gRMQcqz7T2k",
+    "image": "https://i.ytimg.com/vi/gRMQcqz7T2k/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-15T05:10:08Z"
+  },
+  {
+    "id": "13k9gge1",
+    "type": "podcast",
+    "title": "WHAT DOES HE KNOW?",
+    "description": "Deep examination of classified government knowledge regarding UAP phenomena and the deliberate mechanisms controlling information access.",
+    "url": "https://www.youtube.com/watch?v=uc9hPwqc9UU",
+    "image": "https://i.ytimg.com/vi/uc9hPwqc9UU/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-10T21:41:49Z"
+  },
+  {
+    "id": "9beqv6q6",
+    "type": "podcast",
+    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
+    "description": "Methodology for rigorous investigative documentation of high-strangeness phenomena, establishing credible evidentiary frameworks for UAP and paranormal research.",
+    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
+    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
+    "source": "Backwoods Signal ",
+    "publishedAt": "2026-07-05T14:36:01Z"
+  },
+  {
+    "id": "1tur5gws",
+    "type": "podcast",
+    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
+    "description": "Payne Lindsey investigates documented patterns of alien encounters, animal mutilations, and their connection to larger UAP operational activity.",
+    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
+    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
+    "source": "Ninjas Are Butterflies ",
+    "publishedAt": "2026-02-06T11:00:02Z"
+  },
+  {
+    "id": "1diietdp",
+    "type": "podcast",
+    "title": "High Strange Official Trailer | High Strange Podcast",
+    "description": "Investigative podcast series examining unexplained high-strangeness events and the evidence governments have classified for decades.",
+    "url": "https://www.youtube.com/watch?v=Vv6W3c_oHfk",
+    "image": "https://i.ytimg.com/vi/Vv6W3c_oHfk/hqdefault.jpg",
+    "source": "HSM Podcast",
+    "publishedAt": "2023-03-27T15:05:58Z"
+  },
+  {
     "id": "ydo04m1t",
     "type": "podcast",
     "title": "The Varginha Crash and Calvine UFO credibility on the line? - Vinnie Adams | ep. 107",
@@ -58,5 +178,25 @@
     "image": "https://i.ytimg.com/vi/mR_vbKaikzQ/hqdefault.jpg",
     "source": "The Good Trouble Show with Matt Ford",
     "publishedAt": "2026-12-07T10:48:56Z"
+  },
+  {
+    "id": "foopyij0",
+    "type": "podcast",
+    "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
+    "description": "Former UAP Task Force Director Jay Stratton publicly reveals classified government UFO intelligence, corroborating institutional knowledge of non-human phenomena.",
+    "url": "https://www.youtube.com/watch?v=FLsJjxsoW6s",
+    "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
+    "source": "Jack Osbourne",
+    "publishedAt": "2026-11-24T14:00:00Z"
+  },
+  {
+    "id": "nkbxate9",
+    "type": "podcast",
+    "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
+    "description": "Dr. Phil McGraw discloses contents of classified UAP files reviewed before public release, exposing suppressed evidence of government UAP knowledge and institutional cover-up.",
+    "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
+    "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-07-21T21:00:06Z"
   }
 ]
