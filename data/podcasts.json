@@ -30,36 +30,6 @@
     "publishedAt": "2026-11-10T15:10:00Z"
   },
   {
-    "id": "1bej5ftj",
-    "type": "podcast",
-    "title": "The Varginha Incident: Witness Accounts and the Search for Evidence",
-    "description": "The 1996 Varginha incident—Brazil's most credible mass UFO encounter with multiple corroborating witnesses—remains a critical case study in government suppression of extraterrestrial contact evidence. Forensic examination of witness testimony and recovered materials documentation.",
-    "url": "https://www.youtube.com/watch?v=Bq8BR6GTb5E",
-    "image": "https://i.ytimg.com/vi/Bq8BR6GTb5E/hqdefault.jpg",
-    "source": "Evrenin Ötesi UFO Arşivi",
-    "publishedAt": "2026-12-15T17:33:23Z"
-  },
-  {
-    "id": "1m8n7h6r",
-    "type": "podcast",
-    "title": "Alien Materials &amp; UFO Secrets: What Aren’t We Being Told?",
-    "description": "Jake Barber's claims of possession and analysis of exotic extraterrestrial materials represent a critical inflection point in government disclosure. Jay Stratton's official response signals internal Pentagon divisions over material verification protocols.",
-    "url": "https://www.youtube.com/watch?v=D3gT4OE9n1c",
-    "image": "https://i.ytimg.com/vi/D3gT4OE9n1c/hqdefault.jpg",
-    "source": "That UFO Podcast",
-    "publishedAt": "2026-12-07T22:11:32Z"
-  },
-  {
-    "id": "8hrnb5je",
-    "type": "podcast",
-    "title": "Richard Dolan: The Alien Biology Claims That Shocked Him",
-    "description": "Richard Dolan assesses Jake Barber's biological material claims against established protocols for authenticating recovered alien specimens. The credibility gap between whistleblower testimony and institutional verification remains the central obstacle to full disclosure.",
-    "url": "https://www.youtube.com/watch?v=W0T-hlzL5-0",
-    "image": "https://i.ytimg.com/vi/W0T-hlzL5-0/hqdefault.jpg",
-    "source": "That UFO Podcast",
-    "publishedAt": "2026-12-06T18:00:14Z"
-  },
-  {
     "id": "1xycedn1",
     "type": "podcast",
     "title": "Silent Night, Strange Lights: Eight Christmas Day UFO Mysteries",
@@ -90,6 +60,16 @@
     "publishedAt": "2026-12-13T23:13:41Z"
   },
   {
+    "id": "1m4ptps1",
+    "type": "podcast",
+    "title": "Why Recovered UFOs Are Reportedly Completely Hollow",
+    "description": "Structural analysis of recovered craft indicates complete internal hollowing—suggesting non-human engineering principles fundamentally incompatible with conventional aerospace design. This morphological evidence contradicts official narratives and points to advanced propulsion systems operating on principles Earth engineers have yet to reverse-engineer.",
+    "url": "https://www.youtube.com/watch?v=2ssfbUQP1OI",
+    "image": "https://i.ytimg.com/vi/2ssfbUQP1OI/hqdefault.jpg",
+    "source": "Cristina Gomez",
+    "publishedAt": "2026-12-17T23:10:29Z"
+  },
+  {
     "id": "1x63iuh1",
     "type": "podcast",
     "title": "A GLITCH IN TIME?",
@@ -108,16 +88,6 @@
     "image": "https://i.ytimg.com/vi/gRMQcqz7T2k/hqdefault.jpg",
     "source": "FADE TO BLACK Radio",
     "publishedAt": "2026-12-15T05:10:08Z"
-  },
-  {
-    "id": "13k9gge1",
-    "type": "podcast",
-    "title": "WHAT DOES HE KNOW?",
-    "description": "Deep examination of classified government knowledge regarding UAP phenomena and the deliberate mechanisms controlling information access.",
-    "url": "https://www.youtube.com/watch?v=uc9hPwqc9UU",
-    "image": "https://i.ytimg.com/vi/uc9hPwqc9UU/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-10T21:41:49Z"
   },
   {
     "id": "9beqv6q6",
@@ -178,25 +148,5 @@
     "image": "https://i.ytimg.com/vi/mR_vbKaikzQ/hqdefault.jpg",
     "source": "The Good Trouble Show with Matt Ford",
     "publishedAt": "2026-12-07T10:48:56Z"
-  },
-  {
-    "id": "foopyij0",
-    "type": "podcast",
-    "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
-    "description": "Former UAP Task Force Director Jay Stratton publicly reveals classified government UFO intelligence, corroborating institutional knowledge of non-human phenomena.",
-    "url": "https://www.youtube.com/watch?v=FLsJjxsoW6s",
-    "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
-    "source": "Jack Osbourne",
-    "publishedAt": "2026-11-24T14:00:00Z"
-  },
-  {
-    "id": "nkbxate9",
-    "type": "podcast",
-    "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
-    "description": "Dr. Phil McGraw discloses contents of classified UAP files reviewed before public release, exposing suppressed evidence of government UAP knowledge and institutional cover-up.",
-    "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
-    "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-07-21T21:00:06Z"
   }
 ]
