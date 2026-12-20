@@ -10,6 +10,16 @@
     "publishedAt": "2026-11-22T13:00:08Z"
   },
   {
+    "id": "zlmpjzon",
+    "type": "podcast",
+    "title": "The UFO summoning experiment: What Ross Coulthart witnessed in Australia | Reality Check",
+    "description": "Investigative journalist Ross Coulthart documents evidence that human consciousness may directly interface with UAP manifestation, challenging the material-only framework that has dominated official narratives. The implications suggest UAPs operate according to principles fundamentally different from conventional aerospace physics and warrant immediate scientific investigation.",
+    "url": "https://www.youtube.com/watch?v=DttajyxHFN4",
+    "image": "https://i.ytimg.com/vi/DttajyxHFN4/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-11-17T22:00:11Z"
+  },
+  {
     "id": "pwx4rndn",
     "type": "podcast",
     "title": "UAP Top 10 Episode 8 Need to Know",
@@ -18,16 +28,6 @@
     "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
     "source": "ANOMALOUS Documentary",
     "publishedAt": "2026-11-10T15:10:00Z"
-  },
-  {
-    "id": "wsr6bz0w",
-    "type": "podcast",
-    "title": "UAP Top 10 Episode 6 Need to Know",
-    "description": "Weekly compilation of the most significant UAP developments tracking government acknowledgment and suppressed evidence. Essential briefing for understanding the accelerating disclosure timeline.",
-    "url": "https://www.youtube.com/watch?v=C84lKJWu01w",
-    "image": "https://i.ytimg.com/vi/C84lKJWu01w/hqdefault.jpg",
-    "source": "ANOMALOUS Documentary",
-    "publishedAt": "2026-10-29T20:43:31Z"
   },
   {
     "id": "1bej5ftj",
@@ -178,25 +178,5 @@
     "image": "https://i.ytimg.com/vi/mR_vbKaikzQ/hqdefault.jpg",
     "source": "The Good Trouble Show with Matt Ford",
     "publishedAt": "2026-12-07T10:48:56Z"
-  },
-  {
-    "id": "foopyij0",
-    "type": "podcast",
-    "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
-    "description": "Former UAP Task Force director Jay Stratton breaks operational silence on what the government recovered, documented, and concealed—firsthand testimony from the inside.",
-    "url": "https://www.youtube.com/watch?v=FLsJjxsoW6s",
-    "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
-    "source": "Jack Osbourne",
-    "publishedAt": "2026-11-24T14:00:00Z"
-  },
-  {
-    "id": "nkbxate9",
-    "type": "podcast",
-    "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
-    "description": "Dr. Phil McGraw accessed classified UAP files before public release, revealing what intelligence agencies deemed too sensitive for disclosure—Ross Coulthart investigates the redacted truth.",
-    "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
-    "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-07-21T21:00:06Z"
   }
 ]
