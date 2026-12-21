@@ -40,6 +40,16 @@
     "publishedAt": "2026-11-28T15:30:28Z"
   },
   {
+    "id": "seypzt1v",
+    "type": "news",
+    "title": "The Remeasure of a Life: Carl Sagan on the 30th Anniversary of His Death",
+    "description": "Carl Sagan's legacy of scientific rigor and openness to extraterrestrial possibilities remains foundational to credible UAP discourse 30 years after his death.",
+    "url": "https://www.skeptic.com/article/the-remeasure-of-a-life-carl-sagan-on-the-30th-anniversary-of-his-death/",
+    "image": "https://storage.ghost.io/c/36/db/36db2d53-b96a-4b7f-9ea6-1e48a1d7715e/content/images/size/w1200/2026/12/Carl-Sagan-The-Sounds-of-Earth-Print.jpeg",
+    "source": "Skeptic.com",
+    "publishedAt": "2026-12-20T03:49:30Z"
+  },
+  {
     "id": "1n2qqszm",
     "type": "news",
     "title": "Newly Released UFO Files Reveal A Retired Investigator Told The White House About An Alleged Alien Body In 2006",
@@ -70,13 +80,93 @@
     "publishedAt": "2026-12-15T12:00:00Z"
   },
   {
-    "id": "136w5tuo",
+    "id": "1puzvyw1",
     "type": "news",
-    "title": "Latest UFO files reveal encounter with alien bodies at US military base",
-    "description": "Pentagon UFO files contain federal agent testimony documenting recovered non-human biological entities at a U.S. military installation, corroborating decades of suppressed evidence of extraterrestrial contact on American soil.",
-    "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
-    "image": "https://www.unexplained-mysteries.com/images/news_large_retina/news-hq-ufo-swamp.jpg",
-    "source": "Unexplained-mysteries.com",
-    "publishedAt": "2026-12-13T12:40:03Z"
+    "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
+    "description": "Congressional lawmakers demand Pentagon records on egg-shaped UAP objects and exotic materials, targeting NASA and defense contractors over alleged possession and human experimentation programs.",
+    "url": "https://www.foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/AARO-Latest-File-Drop-001.jpg",
+    "source": "Fox News",
+    "publishedAt": "2026-12-13T11:00:36Z"
+  },
+  {
+    "id": "17en4oli",
+    "type": "news",
+    "title": "UFO Whistleblower Is Helping Congress Investigate Claims Of Experiments Involving Mysterious Biological Material",
+    "description": "A former military helicopter pilot who recovered an egg-shaped UAP now advises Congress, providing direct testimony on classified retrieval operations and anomalous biological materials.",
+    "url": "https://brobible.com/culture/article/ufo-whistleblower-congress-secret-biological-experiments/",
+    "image": "https://brobible.com/wp-content/uploads/2026/12/flying-saucer-ufo.jpg",
+    "source": "BroBible",
+    "publishedAt": "2026-12-07T20:57:10Z"
+  },
+  {
+    "id": "qbeazbga",
+    "type": "news",
+    "title": "Secret Pentagon UFO hunt drew blueprints for hidden Nevada bunker to store ‘exotic’ materials",
+    "description": "Declassified Pentagon documents expose Bigelow Aerospace's planned underground Nevada facility designed specifically to store recovered UAP hardware and exotic material samples.",
+    "url": "https://www.foxnews.com/us/secret-pentagon-ufo-hunt-drew-blueprints-hidden-nevada-bunker-store-exotic-materials",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/ufo-declassified-flight-01.jpg",
+    "source": "Fox News",
+    "publishedAt": "2026-11-26T12:00:48Z"
+  },
+  {
+    "id": "1yhwdff1",
+    "type": "news",
+    "title": "UFO file includes 2006 email to White House official claiming US recovered 'alien body' near Canadian border",
+    "description": "A 2006 Bush Library email documents a federal agent's claim of guarding a recovered alien body from a downed craft near Minot Air Force Base—now part of official Pentagon disclosure records.",
+    "url": "https://www.foxnews.com/us/ufo-file-includes-2006-email-white-house-official-claiming-us-recovered-alien-body-near-canadian-border",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/ufo-declassified-flight-01.jpg",
+    "source": "Fox News",
+    "publishedAt": "2026-12-15T11:00:51Z"
+  },
+  {
+    "id": "50kbrbqk",
+    "type": "news",
+    "title": "UFO Journalist Claims Recovered Alien Craft Are Hollow Objects That ‘Appear To Be Driven By Mind’",
+    "description": "Investigative evidence suggests recovered extraterrestrial craft possess consciousness-interface technology, operating through non-conventional propulsion mechanisms fundamentally different from human engineering.",
+    "url": "https://brobible.com/culture/article/alien-intelligence-consciousness-theory-seti-astronomers/",
+    "image": "https://brobible.com/wp-content/uploads/2026/12/alien-life.jpg?resize=1200,675",
+    "source": "BroBible",
+    "publishedAt": "2026-12-14T15:10:17Z"
+  },
+  {
+    "id": "ichlix1g",
+    "type": "news",
+    "title": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports",
+    "description": "Declassified 1952 Pentagon audio confirms Major General John A. Samford stated the Air Force could not explain approximately 20% of reported UAP incidents—establishing institutional uncertainty at the highest levels.",
+    "url": "https://www.foxnews.com/us/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/ufo-declassified-flight-01.jpg",
+    "source": "Fox News",
+    "publishedAt": "2026-12-20T12:00:07Z"
+  },
+  {
+    "id": "7xr7a9e0",
+    "type": "news",
+    "title": "Pentagon’s Ninth UAP File Release Includes 2006 Email Claiming Alien Body Recovered Near Minot Air Force Base",
+    "description": "Pentagon's ninth UAP declassification batch includes 2006 documentation of an alleged recovered alien body, validating whistleblower testimonies previously dismissed as classified.",
+    "url": "https://www.naturalnews.com/2026-12-17-pentagon-file-release-email-alien-body-recovered.html",
+    "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/uap-declassified-files-alien-body-recovery-claim-minot-air-force-base-8059-13760a1d-original.jpg",
+    "source": "Naturalnews.com",
+    "publishedAt": "2026-12-17T06:00:00Z"
+  },
+  {
+    "id": "punmfs3e",
+    "type": "news",
+    "title": "Pentagon Releases Dozens Of New UFO Files, Including Audio Recordings Related To Mysterious 1952 Washington, D.C., Sightings",
+    "description": "Pentagon releases ninth batch of declassified UAP files including audio and documents from the 1952 Washington, D.C. sightings—a historically significant wave of East Coast incursions.",
+    "url": "https://brobible.com/culture/article/pentagon-ninth-ufo-files-military-sightings/",
+    "image": "https://brobible.com/wp-content/uploads/2026/12/Unidentified-Flying-Object-UFO.jpg",
+    "source": "BroBible",
+    "publishedAt": "2026-12-11T16:28:39Z"
+  },
+  {
+    "id": "1vyknpj1",
+    "type": "news",
+    "title": "Delta Pilots Report Unidentified Lights Over Western Oklahoma During Transcontinental Flight",
+    "description": "Delta pilots reported multiple unidentified lights executing coordinated flight patterns over Oklahoma in December 2026, representing ongoing monitoring of commercial aviation corridors by unknown entities.",
+    "url": "https://www.naturalnews.com/2026-12-18-delta-pilots-report-unidentified-lights-western-oklahoma.html",
+    "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/unidentified-aerial-phenomena-delta-air-lines-pilots-airbus-a350-flight-8101-feaba3c2-original.jpg",
+    "source": "Naturalnews.com",
+    "publishedAt": "2026-12-18T06:00:00Z"
   }
 ]
