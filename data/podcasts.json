@@ -10,6 +10,16 @@
     "publishedAt": "2026-11-22T13:00:08Z"
   },
   {
+    "id": "zlmpjzon",
+    "type": "podcast",
+    "title": "The UFO summoning experiment: What Ross Coulthart witnessed in Australia | Reality Check",
+    "description": "Investigative journalist Ross Coulthart documents evidence that human consciousness can facilitate UAP contact during controlled field experiments in Australia, suggesting non-random intelligence behind sighting patterns.",
+    "url": "https://www.youtube.com/watch?v=DttajyxHFN4",
+    "image": "https://i.ytimg.com/vi/DttajyxHFN4/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-11-17T22:00:11Z"
+  },
+  {
     "id": "pwx4rndn",
     "type": "podcast",
     "title": "UAP Top 10 Episode 8 Need to Know",
@@ -18,16 +28,6 @@
     "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
     "source": "ANOMALOUS Documentary",
     "publishedAt": "2026-11-10T15:10:00Z"
-  },
-  {
-    "id": "wsr6bz0w",
-    "type": "podcast",
-    "title": "UAP Top 10 Episode 6 Need to Know",
-    "description": "Weekly breakdown of the most significant UAP developments dominating disclosure narratives. Essential intelligence digest for tracking government acknowledgment momentum.",
-    "url": "https://www.youtube.com/watch?v=C84lKJWu01w",
-    "image": "https://i.ytimg.com/vi/C84lKJWu01w/hqdefault.jpg",
-    "source": "ANOMALOUS Documentary",
-    "publishedAt": "2026-10-29T20:43:31Z"
   },
   {
     "id": "1bej5ftj",
@@ -60,36 +60,6 @@
     "publishedAt": "2026-12-06T18:00:14Z"
   },
   {
-    "id": "1qcmpbdg",
-    "type": "podcast",
-    "title": "Alien Experiments, Reptilian Shootouts &amp; UFO Cover-Ups: Is 2027 the Breaking Point?",
-    "description": "Analysis of documented alien contact protocols, non-human intelligence encounters, and institutional cover-up mechanisms projected to reach critical exposure point in 2027. Structural breakdown of why official secrecy is collapsing.",
-    "url": "https://www.youtube.com/watch?v=SCmeTp6mrPI",
-    "image": "https://i.ytimg.com/vi/SCmeTp6mrPI/hqdefault.jpg",
-    "source": "Somewhere in the Skies w/ Ryan Sprague",
-    "publishedAt": "2026-12-20T00:23:31Z"
-  },
-  {
-    "id": "12absgq1",
-    "type": "podcast",
-    "title": "Spies, Lies, and UFOs: Confessions of a Special Agent (SITS CLASSIC)",
-    "description": "Former FBI counterintelligence specialist reveals classified patterns of government UFO suppression and confirms institutional knowledge of extraterrestrial activity kept from public record for decades.",
-    "url": "https://www.youtube.com/watch?v=zFQXR9NaIdc",
-    "image": "https://i.ytimg.com/vi/zFQXR9NaIdc/hqdefault.jpg",
-    "source": "Somewhere in the Skies w/ Ryan Sprague",
-    "publishedAt": "2026-12-19T13:37:13Z"
-  },
-  {
-    "id": "lim1r51t",
-    "type": "podcast",
-    "title": "Is This Irish Astronomer Months Away from Alien Contact?",
-    "description": "An Irish astronomer's detection methodology has produced credible indicators suggesting imminent first contact with extraterrestrial intelligence, potentially within months of verification.",
-    "url": "https://www.youtube.com/watch?v=uwRYa3gXU0E",
-    "image": "https://i.ytimg.com/vi/uwRYa3gXU0E/hqdefault.jpg",
-    "source": "Somewhere in the Skies w/ Ryan Sprague",
-    "publishedAt": "2026-12-18T17:00:16Z"
-  },
-  {
     "id": "1m4ptps1",
     "type": "podcast",
     "title": "Why Recovered UFOs Are Reportedly Completely Hollow",
@@ -118,36 +88,6 @@
     "image": "https://i.ytimg.com/vi/gRMQcqz7T2k/hqdefault.jpg",
     "source": "FADE TO BLACK Radio",
     "publishedAt": "2026-12-15T05:10:08Z"
-  },
-  {
-    "id": "9beqv6q6",
-    "type": "podcast",
-    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
-    "description": "Methodology for rigorous investigative documentation of high-strangeness phenomena, establishing credible evidentiary frameworks for UAP and paranormal research.",
-    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
-    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
-    "source": "Backwoods Signal ",
-    "publishedAt": "2026-07-05T14:36:01Z"
-  },
-  {
-    "id": "1tur5gws",
-    "type": "podcast",
-    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
-    "description": "Payne Lindsey investigates documented patterns of alien encounters, animal mutilations, and their connection to larger UAP operational activity.",
-    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
-    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
-    "source": "Ninjas Are Butterflies ",
-    "publishedAt": "2026-02-06T11:00:02Z"
-  },
-  {
-    "id": "1diietdp",
-    "type": "podcast",
-    "title": "High Strange Official Trailer | High Strange Podcast",
-    "description": "Investigative podcast series examining unexplained high-strangeness events and the evidence governments have classified for decades.",
-    "url": "https://www.youtube.com/watch?v=Vv6W3c_oHfk",
-    "image": "https://i.ytimg.com/vi/Vv6W3c_oHfk/hqdefault.jpg",
-    "source": "HSM Podcast",
-    "publishedAt": "2023-03-27T15:05:58Z"
   },
   {
     "id": "ydo04m1t",
@@ -198,5 +138,15 @@
     "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
     "source": "NewsNation",
     "publishedAt": "2026-07-21T21:00:06Z"
+  },
+  {
+    "id": "1by3vj11",
+    "type": "podcast",
+    "title": "What It Cost Me to Chase the UFO Story | Jeremy Corbell",
+    "description": "Jeremy Corbell details the professional and personal costs of sustained UFO/UAP investigation, exposing the institutional and financial pressures designed to silence independent disclosure journalists.",
+    "url": "https://www.youtube.com/watch?v=hf8MORyNcgM",
+    "image": "https://i.ytimg.com/vi/hf8MORyNcgM/hqdefault.jpg",
+    "source": "The Why Files",
+    "publishedAt": "2026-07-20T19:00:26Z"
   }
 ]
