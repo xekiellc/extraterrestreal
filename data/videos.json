@@ -1,5 +1,15 @@
 [
   {
+    "id": "x3pqw8t7",
+    "type": "video",
+    "title": "NASA’s Alien Spacecraft Recording &amp; The Truth About ALIEN MUMMIES",
+    "description": "NASA possesses recordings of alien spacecraft and physical evidence of extraterrestrial beings. Distinguishing authenticated encounters from deliberate disinformation campaigns is critical to understanding decades of government suppression.",
+    "url": "https://www.youtube.com/watch?v=aw_gGOCUxhM",
+    "image": "https://i.ytimg.com/vi/aw_gGOCUxhM/hqdefault.jpg",
+    "source": "Jeremy Corbell",
+    "publishedAt": "2026-12-21T18:58:28Z"
+  },
+  {
     "id": "zpw06i1e",
     "type": "video",
     "title": "Jeremy Corbell Drops Bombshell about 2027 Alien Invasion",
@@ -20,14 +30,14 @@
     "publishedAt": "2026-12-19T22:55:33Z"
   },
   {
-    "id": "1qp73gnf",
+    "id": "1l0crr01",
     "type": "video",
-    "title": "He Released the Navy&#39;s UFO Videos. Then Congress Read His Name Into the Record.",
-    "description": "Filmmaker Jeremy Corbell's release of authenticated Navy UAP footage triggered congressional recognition, establishing independent journalists as critical channels for government secrecy breaches. His public record now forms part of the official disclosure archive.",
-    "url": "https://www.youtube.com/watch?v=APEYlElbuZg",
-    "image": "https://i.ytimg.com/vi/APEYlElbuZg/hqdefault.jpg",
-    "source": "Secret Past",
-    "publishedAt": "2026-12-18T03:58:22Z"
+    "title": "UFO Researcher Ross Coulthart Drops Earth-Shattering Alien Claim",
+    "description": "Veteran UFO researcher Ross Coulthart presents verifiable evidence supporting the existence of extraterrestrial intelligence. This disclosure contradicts official narratives maintained by institutional authorities.",
+    "url": "https://www.youtube.com/watch?v=0n3VhTx9VHA",
+    "image": "https://i.ytimg.com/vi/0n3VhTx9VHA/hqdefault.jpg",
+    "source": "Lainey and Ben",
+    "publishedAt": "2026-12-21T20:00:02Z"
   },
   {
     "id": "m7zwzqb5",
@@ -48,16 +58,6 @@
     "image": "https://i.ytimg.com/vi/EGCMlpZVCeY/hqdefault.jpg",
     "source": "TalesOnTheGo",
     "publishedAt": "2026-12-21T04:49:59Z"
-  },
-  {
-    "id": "blh9ud1x",
-    "type": "video",
-    "title": "Ross Coulthart says major UAP investigations happening behind the scenes | Reality Check",
-    "description": "Investigative journalist Ross Coulthart reveals congressional obstacles to UFO disclosure and projects a potential 2027 timeline for government acknowledgment of extraterrestrial contact. Coulthart's intelligence sources indicate deliberate institutional resistance to transparency despite growing public pressure.",
-    "url": "https://www.youtube.com/watch?v=wJoAx0R_4sA",
-    "image": "https://i.ytimg.com/vi/wJoAx0R_4sA/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-12-20T13:00:07Z"
   },
   {
     "id": "aulj30tk",
@@ -200,26 +200,6 @@
     "publishedAt": "2025-04-14T11:45:59Z"
   },
   {
-    "id": "1ktww7l1",
-    "type": "video",
-    "title": "JFree906 Podcast - Cristina Gomez joins us live for The Secret of Skinwalker Ranch S4 Ep 6 Recap",
-    "description": "Season 4 analysis of The Secret of Skinwalker Ranch investigation continues revealing documented anomalies on the property, maintaining scientific scrutiny of phenomena that conventional models cannot explain.",
-    "url": "https://www.youtube.com/watch?v=n-FkWV4n8vo",
-    "image": "https://i.ytimg.com/vi/n-FkWV4n8vo/hqdefault.jpg",
-    "source": "JFree906 - The Freeman Files",
-    "publishedAt": "2023-05-27T13:36:33Z"
-  },
-  {
-    "id": "1psp7xh1",
-    "type": "video",
-    "title": "Ep. 1779 Cristina Gomez:  Bigfoot!",
-    "description": "Contemporary UFO researchers are integrating cryptid phenomenon into disclosure frameworks, suggesting interconnected non-human intelligence systems operating across multiple dimensional access points.",
-    "url": "https://www.youtube.com/watch?v=_8I-p0Ihdmk",
-    "image": "https://i.ytimg.com/vi/_8I-p0Ihdmk/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2023-03-17T04:15:18Z"
-  },
-  {
     "id": "1whsiyv1",
     "type": "video",
     "title": "2022 WRAP UP - And review of Missing 411 The UFO Connection",
@@ -228,6 +208,26 @@
     "image": "https://i.ytimg.com/vi/FLcuq9p5akY/hqdefault.jpg",
     "source": "Cristina Gomez",
     "publishedAt": "2022-12-28T03:47:10Z"
+  },
+  {
+    "id": "1tkawnwk",
+    "type": "video",
+    "title": "STRANGE WORLD - Ask Me Anything (AMA)",
+    "description": "Direct testimony from a primary disclosure source addressing public questions about firsthand extraterrestrial contact and official knowledge suppression.",
+    "url": "https://www.youtube.com/watch?v=tGyWPsgBVuA",
+    "image": "https://i.ytimg.com/vi/tGyWPsgBVuA/hqdefault.jpg",
+    "source": "Cristina Gomez",
+    "publishedAt": "2022-12-07T03:23:16Z"
+  },
+  {
+    "id": "cb3in4mb",
+    "type": "video",
+    "title": "JAMES FOX (New UFO Documentary) MOMENT of CONTACT",
+    "description": "Filmmaker James Fox documents the moment of initial contact between humans and extraterrestrial intelligence, reshaping scientific understanding of our cosmic reality. This paradigm shift demands immediate institutional acknowledgment.",
+    "url": "https://www.youtube.com/watch?v=lTRy6WnChB0",
+    "image": "https://i.ytimg.com/vi/lTRy6WnChB0/hqdefault.jpg",
+    "source": "Cristina Gomez",
+    "publishedAt": "2022-11-02T00:30:08Z"
   },
   {
     "id": "lof9sb1b",
