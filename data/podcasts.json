@@ -90,6 +90,16 @@
     "publishedAt": "2026-12-19T13:37:13Z"
   },
   {
+    "id": "1qyuz6ph",
+    "type": "podcast",
+    "title": "F2B BREAKING NEWS: Tuesday, December 22, 2026",
+    "description": "Comprehensive news briefing covering critical developments in UAP disclosure and government transparency as of December 22, 2026. Essential situational update on verified incidents and official acknowledgments.",
+    "url": "https://www.youtube.com/watch?v=shf1oo4hoO4",
+    "image": "https://i.ytimg.com/vi/shf1oo4hoO4/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-22T21:10:54Z"
+  },
+  {
     "id": "1qi01ic1",
     "type": "podcast",
     "title": "Daniel Noah: Non-Human Intelligence",
@@ -108,16 +118,6 @@
     "image": "https://i.ytimg.com/vi/2ssfbUQP1OI/hqdefault.jpg",
     "source": "Cristina Gomez",
     "publishedAt": "2026-12-17T23:10:29Z"
-  },
-  {
-    "id": "1x63iuh1",
-    "type": "podcast",
-    "title": "A GLITCH IN TIME?",
-    "description": "Investigation into temporal anomalies associated with contact events reveals potential links between UAP phenomena and space-time manipulation. Evidence suggests non-human technology operates across dimensional boundaries humans are only beginning to understand.",
-    "url": "https://www.youtube.com/watch?v=UNS5wnjCyaY",
-    "image": "https://i.ytimg.com/vi/UNS5wnjCyaY/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-17T18:41:19Z"
   },
   {
     "id": "9beqv6q6",
@@ -180,16 +180,6 @@
     "publishedAt": "2026-12-07T10:48:56Z"
   },
   {
-    "id": "glt8j9dl",
-    "type": "podcast",
-    "title": "Could a radar &#39;UFO&#39; be an electronic illusion?",
-    "description": "Researcher Jacques Vallée presents new analysis of the 2004 USS Nimitz encounter, examining whether radar signatures in credible military cases could represent technological deception rather than sensor artifacts—a critical distinction for understanding adversarial UAP capabilities.",
-    "url": "https://www.youtube.com/watch?v=5n0HuOMvqVU",
-    "image": "https://i.ytimg.com/vi/5n0HuOMvqVU/hqdefault.jpg",
-    "source": "Hidden Files Uncovered",
-    "publishedAt": "2026-12-12T15:00:22Z"
-  },
-  {
     "id": "foopyij0",
     "type": "podcast",
     "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
@@ -198,5 +188,15 @@
     "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
     "source": "Jack Osbourne",
     "publishedAt": "2026-11-24T14:00:00Z"
+  },
+  {
+    "id": "19kjkdnk",
+    "type": "podcast",
+    "title": "Hier geht etwas vor sich – keiner weiß, was (UFO-Experte)",
+    "description": "Expert analysis based on direct testimony from combat pilots, military witnesses, and credible whistleblowers documenting unexplained aerial phenomena with no conventional explanation. Something significant is occurring—and official channels remain silent.",
+    "url": "https://www.youtube.com/watch?v=Feuyd0BHKEQ",
+    "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
+    "source": "{ungeskriptet} by Ben",
+    "publishedAt": "2026-10-21T16:00:23Z"
   }
 ]

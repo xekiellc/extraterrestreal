@@ -40,6 +40,16 @@
     "publishedAt": "2026-11-28T15:30:28Z"
   },
   {
+    "id": "1o1ilsto",
+    "type": "news",
+    "title": "10 Sci-Fi Books Everybody Should Read At Least Once In Their Life",
+    "description": "Science fiction literature has long served as a cultural preparation mechanism for humanity's encounter with extraterrestrial reality. Essential works in the genre function as psychological frameworks for processing the disclosure that governments have systematically withheld.",
+    "url": "https://screenrant.com/sci-fi-books-everyone-should-read/",
+    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/art-of-a-martian-tripod-from-war-of-the-worlds.jpg?w=1600&h=900&fit=crop",
+    "source": "Screen Rant",
+    "publishedAt": "2026-12-21T19:00:20Z"
+  },
+  {
     "id": "1akucekn",
     "type": "news",
     "title": "Mysterious 'black triangle' UFO caught on camera as witnesses describe giant 'hologram' that vanished in seconds",
@@ -68,16 +78,6 @@
     "image": "https://brobible.com/wp-content/uploads/2026/12/alien-body-on-table.jpg?resize=1200,675",
     "source": "BroBible",
     "publishedAt": "2026-12-16T15:14:16Z"
-  },
-  {
-    "id": "99kmd96n",
-    "type": "news",
-    "title": "“He actually saw the body of an alien”: What an email found in US classified UFO files reveals",
-    "description": "Declassified UFO files contain correspondence detailing a 1960s recovery operation of an intact flying saucer by US military forces, with testimony from a witness claiming direct observation of a non-human biological entity. This contemporaneous documentation provides documentary evidence of government acquisition and sequestration of extraterrestrial craft and remains.",
-    "url": "https://en.protothema.gr/2026/12/15/he-actually-saw-the-body-of-an-alien-what-an-email-found-in-us-classified-ufo-files-reveals/",
-    "image": "https://en.protothema.gr/wp-content/uploads/2026/12/fakeloi_ufo_mk.webp",
-    "source": "Protothema.gr",
-    "publishedAt": "2026-12-15T20:04:00Z"
   },
   {
     "id": "1puzvyw1",
@@ -148,6 +148,16 @@
     "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/uap-declassified-files-alien-body-recovery-claim-minot-air-force-base-8059-13760a1d-original.jpg",
     "source": "Naturalnews.com",
     "publishedAt": "2026-12-17T06:00:00Z"
+  },
+  {
+    "id": "99kmd96n",
+    "type": "news",
+    "title": "“He actually saw the body of an alien”: What an email found in US classified UFO files reveals",
+    "description": "Declassified UFO files contain correspondence detailing a 1960s recovery operation of an intact flying saucer by US military forces, with testimony from a witness claiming direct observation of a non-human biological entity. This contemporaneous documentation provides documentary evidence of government acquisition and sequestration of extraterrestrial craft and remains.",
+    "url": "https://en.protothema.gr/2026/12/15/he-actually-saw-the-body-of-an-alien-what-an-email-found-in-us-classified-ufo-files-reveals/",
+    "image": "https://en.protothema.gr/wp-content/uploads/2026/12/fakeloi_ufo_mk.webp",
+    "source": "Protothema.gr",
+    "publishedAt": "2026-12-15T20:04:00Z"
   },
   {
     "id": "punmfs3e",
