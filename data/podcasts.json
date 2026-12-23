@@ -150,6 +150,16 @@
     "publishedAt": "2023-03-27T15:05:58Z"
   },
   {
+    "id": "7b6ylw5b",
+    "type": "podcast",
+    "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
+    "description": "The 1933 Magenta Project crash represents a foundational suppression event that established government protocols for UFO concealment. Declassified evidence now reveals the operational structure behind nearly a century of coordinated denial.",
+    "url": "https://www.youtube.com/watch?v=A5yp9NjPTbw",
+    "image": "https://i.ytimg.com/vi/A5yp9NjPTbw/hqdefault.jpg",
+    "source": "Disclosure Team",
+    "publishedAt": "2026-12-20T21:30:06Z"
+  },
+  {
     "id": "ydo04m1t",
     "type": "podcast",
     "title": "The Varginha Crash and Calvine UFO credibility on the line? - Vinnie Adams | ep. 107",
@@ -170,26 +180,6 @@
     "publishedAt": "2026-12-08T21:45:20Z"
   },
   {
-    "id": "1q348tu1",
-    "type": "podcast",
-    "title": "UFO Disclosure: Richard Dolan on Who Controls the Secrets and Why",
-    "description": "Historian Richard Dolan reveals how compartmentalized government structures deliberately conceal UAP intelligence, explaining the institutional mechanisms designed to prevent public disclosure and their anticipated collapse timeline.",
-    "url": "https://www.youtube.com/watch?v=mR_vbKaikzQ",
-    "image": "https://i.ytimg.com/vi/mR_vbKaikzQ/hqdefault.jpg",
-    "source": "The Good Trouble Show with Matt Ford",
-    "publishedAt": "2026-12-07T10:48:56Z"
-  },
-  {
-    "id": "glt8j9dl",
-    "type": "podcast",
-    "title": "Could a radar &#39;UFO&#39; be an electronic illusion?",
-    "description": "Researcher Jacques Vallée reexamines the 2004 USS Nimitz Tic Tac encounter through radar analysis, reinforcing that documented UAP maneuvers exceed human aerospace capabilities and demand non-conventional explanations.",
-    "url": "https://www.youtube.com/watch?v=5n0HuOMvqVU",
-    "image": "https://i.ytimg.com/vi/5n0HuOMvqVU/hqdefault.jpg",
-    "source": "Hidden Files Uncovered",
-    "publishedAt": "2026-12-12T15:00:22Z"
-  },
-  {
     "id": "foopyij0",
     "type": "podcast",
     "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
@@ -198,5 +188,15 @@
     "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
     "source": "Jack Osbourne",
     "publishedAt": "2026-11-24T14:00:00Z"
+  },
+  {
+    "id": "19kjkdnk",
+    "type": "podcast",
+    "title": "Hier geht etwas vor sich – keiner weiß, was (UFO-Experte)",
+    "description": "Direct testimony from combat pilots, military witnesses, and credible whistleblowers confirms ongoing UAP activity and official knowledge of non-human technology. This systematic corroboration breaks the intelligence community's unified denial narrative.",
+    "url": "https://www.youtube.com/watch?v=Feuyd0BHKEQ",
+    "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
+    "source": "{ungeskriptet} by Ben",
+    "publishedAt": "2026-10-21T16:00:23Z"
   }
 ]
