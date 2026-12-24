@@ -60,6 +60,36 @@
     "publishedAt": "2026-12-07T22:11:32Z"
   },
   {
+    "id": "1xycedn1",
+    "type": "podcast",
+    "title": "Silent Night, Strange Lights: Eight Christmas Day UFO Mysteries",
+    "description": "Eight documented UFO incidents on Christmas Day reveal a pattern of non-human activity during significant dates—suggesting coordinated surveillance or intentional contact attempts. The historical record demands serious scrutiny.",
+    "url": "https://www.youtube.com/watch?v=js2gifjw-m0",
+    "image": "https://i.ytimg.com/vi/js2gifjw-m0/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-12-21T14:00:08Z"
+  },
+  {
+    "id": "1qcmpbdg",
+    "type": "podcast",
+    "title": "Alien Experiments, Reptilian Shootouts &amp; UFO Cover-Ups: Is 2027 the Breaking Point?",
+    "description": "Intelligence analysts and researchers forecast 2027 as a critical inflection point for extraterrestrial contact and government disclosure. Escalating UAP activity and institutional pressure suggest the suppression timeline is collapsing.",
+    "url": "https://www.youtube.com/watch?v=SCmeTp6mrPI",
+    "image": "https://i.ytimg.com/vi/SCmeTp6mrPI/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-12-20T23:54:54Z"
+  },
+  {
+    "id": "12absgq1",
+    "type": "podcast",
+    "title": "Spies, Lies, and UFOs: Confessions of a Special Agent (SITS CLASSIC)",
+    "description": "A former FBI counterintelligence specialist provides firsthand testimony on federal UFO investigations and institutional cover-up protocols. Direct witness accounts from inside the intelligence apparatus validate decades of suppression.",
+    "url": "https://www.youtube.com/watch?v=zFQXR9NaIdc",
+    "image": "https://i.ytimg.com/vi/zFQXR9NaIdc/hqdefault.jpg",
+    "source": "Somewhere in the Skies w/ Ryan Sprague",
+    "publishedAt": "2026-12-19T13:37:13Z"
+  },
+  {
     "id": "t07w5c20",
     "type": "podcast",
     "title": "M.D. Selig: UFO/UAP Whistleblowers",
@@ -118,5 +148,55 @@
     "image": "https://i.ytimg.com/vi/Vv6W3c_oHfk/hqdefault.jpg",
     "source": "HSM Podcast",
     "publishedAt": "2023-03-27T15:05:58Z"
+  },
+  {
+    "id": "7b6ylw5b",
+    "type": "podcast",
+    "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
+    "description": "The 1933 Magenta UFO crash represents one of history's most heavily classified recovery operations, predating Roswell by over a decade. Declassified evidence now confirms advanced non-terrestrial craft in government possession.",
+    "url": "https://www.youtube.com/watch?v=A5yp9NjPTbw",
+    "image": "https://i.ytimg.com/vi/A5yp9NjPTbw/hqdefault.jpg",
+    "source": "Disclosure Team",
+    "publishedAt": "2026-12-20T21:30:06Z"
+  },
+  {
+    "id": "ydo04m1t",
+    "type": "podcast",
+    "title": "The Varginha Crash and Calvine UFO credibility on the line? - Vinnie Adams | ep. 107",
+    "description": "The Varginha crash and Calvine UFO photograph credibility assessments establish evidentiary standards that authenticate multiple independent, corroborating contact incidents. Physical evidence now demands institutional accountability.",
+    "url": "https://www.youtube.com/watch?v=bT-7zCVlqM0",
+    "image": "https://i.ytimg.com/vi/bT-7zCVlqM0/hqdefault.jpg",
+    "source": "Area52 Clips",
+    "publishedAt": "2026-12-10T05:00:04Z"
+  },
+  {
+    "id": "j6hoic4k",
+    "type": "podcast",
+    "title": "Disclosure will reveal the mysteries of all alien races - Vinnie Adams | ep. 107",
+    "description": "Full disclosure will expose the existence of multiple extraterrestrial species with distinct characteristics, capabilities, and historical interactions with human civilization. This taxonomic knowledge has been compartmentalized for over seventy years.",
+    "url": "https://www.youtube.com/watch?v=aOt1eBymiII",
+    "image": "https://i.ytimg.com/vi/aOt1eBymiII/hqdefault.jpg",
+    "source": "Area52 Clips",
+    "publishedAt": "2026-12-08T21:45:20Z"
+  },
+  {
+    "id": "foopyij0",
+    "type": "podcast",
+    "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
+    "description": "A former Pentagon UAP Task Force director confirms institutional knowledge of non-human intelligence and reveals classified recovery and analysis protocols. Insider disclosure from the government's own investigative apparatus.",
+    "url": "https://www.youtube.com/watch?v=FLsJjxsoW6s",
+    "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
+    "source": "Jack Osbourne",
+    "publishedAt": "2026-11-24T14:00:00Z"
+  },
+  {
+    "id": "19kjkdnk",
+    "type": "podcast",
+    "title": "Hier geht etwas vor sich – keiner weiß, was (UFO-Experte)",
+    "description": "German-language investigation documents military pilot accounts and whistleblower testimony confirming systematic UFO encounters and official denial protocols across NATO installations. International suppression networks now exposed.",
+    "url": "https://www.youtube.com/watch?v=Feuyd0BHKEQ",
+    "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
+    "source": "{ungeskriptet} by Ben",
+    "publishedAt": "2026-10-21T16:00:23Z"
   }
 ]
