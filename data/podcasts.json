@@ -120,66 +120,6 @@
     "publishedAt": "2026-12-22T21:10:54Z"
   },
   {
-    "id": "9beqv6q6",
-    "type": "podcast",
-    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
-    "description": "Systematic investigative protocols for documenting paranormal and UFO phenomena are revealed, establishing methodological standards for field researchers tracking extraterrestrial activity outside official government channels.",
-    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
-    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
-    "source": "Backwoods Signal ",
-    "publishedAt": "2026-07-05T14:36:01Z"
-  },
-  {
-    "id": "1tur5gws",
-    "type": "podcast",
-    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
-    "description": "Payne Lindsey examines the interconnected pattern of alien encounters, animal mutilations, and paranormal activity as evidence of coordinated non-human presence monitoring Earth's biological systems.",
-    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
-    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
-    "source": "Ninjas Are Butterflies ",
-    "publishedAt": "2026-02-06T11:00:02Z"
-  },
-  {
-    "id": "1diietdp",
-    "type": "podcast",
-    "title": "High Strange Official Trailer | High Strange Podcast",
-    "description": "Payne Lindsey's investigative framework separates documented extraterrestrial contact from speculation, establishing evidentiary standards for evaluating high-strangeness incidents and government response patterns.",
-    "url": "https://www.youtube.com/watch?v=Vv6W3c_oHfk",
-    "image": "https://i.ytimg.com/vi/Vv6W3c_oHfk/hqdefault.jpg",
-    "source": "HSM Podcast",
-    "publishedAt": "2023-03-27T15:05:58Z"
-  },
-  {
-    "id": "7b6ylw5b",
-    "type": "podcast",
-    "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
-    "description": "The 1933 Magenta UFO crash represents one of history's most heavily classified recovery operations, predating Roswell by over a decade. Declassified evidence now confirms advanced non-terrestrial craft in government possession.",
-    "url": "https://www.youtube.com/watch?v=A5yp9NjPTbw",
-    "image": "https://i.ytimg.com/vi/A5yp9NjPTbw/hqdefault.jpg",
-    "source": "Disclosure Team",
-    "publishedAt": "2026-12-20T21:30:06Z"
-  },
-  {
-    "id": "ydo04m1t",
-    "type": "podcast",
-    "title": "The Varginha Crash and Calvine UFO credibility on the line? - Vinnie Adams | ep. 107",
-    "description": "The Varginha crash and Calvine UFO photograph credibility assessments establish evidentiary standards that authenticate multiple independent, corroborating contact incidents. Physical evidence now demands institutional accountability.",
-    "url": "https://www.youtube.com/watch?v=bT-7zCVlqM0",
-    "image": "https://i.ytimg.com/vi/bT-7zCVlqM0/hqdefault.jpg",
-    "source": "Area52 Clips",
-    "publishedAt": "2026-12-10T05:00:04Z"
-  },
-  {
-    "id": "j6hoic4k",
-    "type": "podcast",
-    "title": "Disclosure will reveal the mysteries of all alien races - Vinnie Adams | ep. 107",
-    "description": "Full disclosure will expose the existence of multiple extraterrestrial species with distinct characteristics, capabilities, and historical interactions with human civilization. This taxonomic knowledge has been compartmentalized for over seventy years.",
-    "url": "https://www.youtube.com/watch?v=aOt1eBymiII",
-    "image": "https://i.ytimg.com/vi/aOt1eBymiII/hqdefault.jpg",
-    "source": "Area52 Clips",
-    "publishedAt": "2026-12-08T21:45:20Z"
-  },
-  {
     "id": "foopyij0",
     "type": "podcast",
     "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
@@ -198,5 +138,15 @@
     "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
     "source": "{ungeskriptet} by Ben",
     "publishedAt": "2026-10-21T16:00:23Z"
+  },
+  {
+    "id": "nkbxate9",
+    "type": "podcast",
+    "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
+    "description": "Dr. Phil McGraw gained early access to classified UAP documentation unavailable to the general public, revealing what government gatekeepers have been withholding from disclosure. His findings represent a significant breach in the official information embargo surrounding non-human intelligence.",
+    "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
+    "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-07-21T21:00:06Z"
   }
 ]
