@@ -110,14 +110,74 @@
     "publishedAt": "2026-12-23T05:08:27Z"
   },
   {
-    "id": "1qyuz6ph",
+    "id": "1qi01ic1",
     "type": "podcast",
-    "title": "F2B BREAKING NEWS: Tuesday, December 22, 2026",
-    "description": "Comprehensive news briefing covering critical developments in UAP disclosure and government transparency as of December 22, 2026. Essential situational update on verified incidents and official acknowledgments.",
-    "url": "https://www.youtube.com/watch?v=shf1oo4hoO4",
-    "image": "https://i.ytimg.com/vi/shf1oo4hoO4/hqdefault.jpg",
+    "title": "Daniel Noah: Non-Human Intelligence",
+    "description": "Daniel Noah documents the progression from scientific skepticism to direct experiencer testimony regarding non-human intelligence. His account bridges the credibility gap between dismissal and disclosure.",
+    "url": "https://www.youtube.com/watch?v=5UGuGMXBjng",
+    "image": "https://i.ytimg.com/vi/5UGuGMXBjng/hqdefault.jpg",
     "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-22T21:10:54Z"
+    "publishedAt": "2026-12-22T05:06:50Z"
+  },
+  {
+    "id": "9beqv6q6",
+    "type": "podcast",
+    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
+    "description": "Backwoods Signal reveals its investigative methodology across 64 paranormal and 50 UFO cases, establishing the systematic rigor required to separate signal from noise in high-strangeness documentation.",
+    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
+    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
+    "source": "Backwoods Signal ",
+    "publishedAt": "2026-07-05T14:36:01Z"
+  },
+  {
+    "id": "1tur5gws",
+    "type": "podcast",
+    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
+    "description": "Payne Lindsey examines the interconnected phenomena of alien encounters, animal mutilations, and paranormal activity—patterns the mainstream media continues to compartmentalize.",
+    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
+    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
+    "source": "Ninjas Are Butterflies ",
+    "publishedAt": "2026-02-06T11:00:02Z"
+  },
+  {
+    "id": "1diietdp",
+    "type": "podcast",
+    "title": "High Strange Official Trailer | High Strange Podcast",
+    "description": "High Strange Podcast commits to forensic separation of fact from fiction in documented anomalous events, refusing both debunking and credulity as investigative tools.",
+    "url": "https://www.youtube.com/watch?v=Vv6W3c_oHfk",
+    "image": "https://i.ytimg.com/vi/Vv6W3c_oHfk/hqdefault.jpg",
+    "source": "HSM Podcast",
+    "publishedAt": "2023-03-27T15:05:58Z"
+  },
+  {
+    "id": "7b6ylw5b",
+    "type": "podcast",
+    "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
+    "description": "The 1933 Magenta UFO crash represents a foundational case whose complexities and cover layers suggest decades-long institutional suppression predating modern disclosure debates.",
+    "url": "https://www.youtube.com/watch?v=A5yp9NjPTbw",
+    "image": "https://i.ytimg.com/vi/A5yp9NjPTbw/hqdefault.jpg",
+    "source": "Disclosure Team",
+    "publishedAt": "2026-12-20T21:30:06Z"
+  },
+  {
+    "id": "ydo04m1t",
+    "type": "podcast",
+    "title": "The Varginha Crash and Calvine UFO credibility on the line? - Vinnie Adams | ep. 107",
+    "description": "The Varginha crash and Calvine UFO photograph credibility are tested against forensic evidence, challenging the institutional gatekeeping of multiple-witness events.",
+    "url": "https://www.youtube.com/watch?v=bT-7zCVlqM0",
+    "image": "https://i.ytimg.com/vi/bT-7zCVlqM0/hqdefault.jpg",
+    "source": "Area52 Clips",
+    "publishedAt": "2026-12-10T05:00:04Z"
+  },
+  {
+    "id": "j6hoic4k",
+    "type": "podcast",
+    "title": "Disclosure will reveal the mysteries of all alien races - Vinnie Adams | ep. 107",
+    "description": "Full disclosure will necessarily reveal the taxonomies, intentions, and historical contact records of multiple non-human intelligent species—information withheld from public understanding for generations.",
+    "url": "https://www.youtube.com/watch?v=aOt1eBymiII",
+    "image": "https://i.ytimg.com/vi/aOt1eBymiII/hqdefault.jpg",
+    "source": "Area52 Clips",
+    "publishedAt": "2026-12-08T21:45:20Z"
   },
   {
     "id": "foopyij0",
@@ -138,15 +198,5 @@
     "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
     "source": "{ungeskriptet} by Ben",
     "publishedAt": "2026-10-21T16:00:23Z"
-  },
-  {
-    "id": "nkbxate9",
-    "type": "podcast",
-    "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
-    "description": "Dr. Phil McGraw gained early access to classified UAP documentation unavailable to the general public, revealing what government gatekeepers have been withholding from disclosure. His findings represent a significant breach in the official information embargo surrounding non-human intelligence.",
-    "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
-    "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-07-21T21:00:06Z"
   }
 ]
