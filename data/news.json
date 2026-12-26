@@ -1,5 +1,15 @@
 [
   {
+    "id": "e2udwn1a",
+    "type": "news",
+    "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+    "description": "Trump administration relaxed evidentiary standards for UFO report validation, raising questions about whether disclosure efforts prioritize political narrative over rigorous analysis. The move threatens credibility of ongoing government UAP investigations.",
+    "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22a75fcb0e5-1797433183.jpg?resize=1920%2C1440",
+    "source": "Al Jazeera English",
+    "publishedAt": "2026-12-24T19:17:56Z"
+  },
+  {
     "id": "zsq99q25",
     "type": "news",
     "title": "Christian leaders point to Bible prophecy, warn UFO disclosures signal ‘spiritual deception,’ not aliens",
@@ -28,16 +38,6 @@
     "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150458330.jpg?quality=75&strip=all&w=1200",
     "source": "New York Post",
     "publishedAt": "2026-11-30T15:58:25Z"
-  },
-  {
-    "id": "13rmmax9",
-    "type": "news",
-    "title": "Congress demands Pentagon stop stonewalling on release of UFO files — including mysterious flying triangles",
-    "description": "A bipartisan coalition of lawmakers is formally demanding the DIA declassify six specific UAP files, including footage of triangular craft that have already been partially exposed by investigative reporting. The files have been withheld from Congress itself — a direct challenge to civilian oversight of a democratic government.",
-    "url": "https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/",
-    "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150219427.jpg?quality=75&strip=all&w=1200",
-    "source": "New York Post",
-    "publishedAt": "2026-11-28T15:30:28Z"
   },
   {
     "id": "1o1ilsto",
@@ -70,16 +70,6 @@
     "publishedAt": "2026-12-20T03:49:30Z"
   },
   {
-    "id": "1n2qqszm",
-    "type": "news",
-    "title": "Newly Released UFO Files Reveal A Retired Investigator Told The White House About An Alleged Alien Body In 2006",
-    "description": "Declassified Pentagon documents include a 2006 White House communication from a retired investigator detailing alleged extraterrestrial remains from a 1960s crash recovery—direct evidence of government knowledge of non-human biological entities and decades of institutional silence.",
-    "url": "https://brobible.com/culture/article/pentagon-ufo-files-alien-body-email/",
-    "image": "https://brobible.com/wp-content/uploads/2026/12/alien-body-on-table.jpg?resize=1200,675",
-    "source": "BroBible",
-    "publishedAt": "2026-12-16T15:14:16Z"
-  },
-  {
     "id": "1puzvyw1",
     "type": "news",
     "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
@@ -108,5 +98,65 @@
     "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/ufo-declassified-flight-01.jpg",
     "source": "Fox News",
     "publishedAt": "2026-11-26T12:00:48Z"
+  },
+  {
+    "id": "1yhwdff1",
+    "type": "news",
+    "title": "UFO file includes 2006 email to White House official claiming US recovered 'alien body' near Canadian border",
+    "description": "Bush-era White House correspondence documents a federal agent's claim of guarding a recovered extraterrestrial body near Minot Air Force Base, placing potential alien recovery operations under direct executive knowledge. This marks the first contemporaneous documentation of an alleged bodies-recovery claim at presidential level.",
+    "url": "https://www.foxnews.com/us/ufo-file-includes-2006-email-white-house-official-claiming-us-recovered-alien-body-near-canadian-border",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/ufo-declassified-flight-01.jpg",
+    "source": "Fox News",
+    "publishedAt": "2026-12-15T11:00:51Z"
+  },
+  {
+    "id": "50kbrbqk",
+    "type": "news",
+    "title": "UFO Journalist Claims Recovered Alien Craft Are Hollow Objects That ‘Appear To Be Driven By Mind’",
+    "description": "Investigative evidence suggests recovered craft possess unconventional propulsion mechanisms responsive to consciousness, fundamentally altering current understanding of UAP physics and technology. The finding implies non-human intelligence operates on principles beyond conventional aerospace engineering.",
+    "url": "https://brobible.com/culture/article/alien-intelligence-consciousness-theory-seti-astronomers/",
+    "image": "https://brobible.com/wp-content/uploads/2026/12/alien-life.jpg?resize=1200,675",
+    "source": "BroBible",
+    "publishedAt": "2026-12-14T15:10:17Z"
+  },
+  {
+    "id": "txc0zm1u",
+    "type": "news",
+    "title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs",
+    "description": "2026 Pentagon releases document FBI surveillance of silent black triangles and luminous craft near critical U.S. defense installations, confirming sustained monitoring of anomalous objects at restricted military sites. Persistent unknowns despite full tactical observation capabilities indicate non-human origin.",
+    "url": "https://www.foxnews.com/us/pentagons-biggest-2026-ufo-file-releases-silent-black-triangles-glowing-orbs",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/AARO-Latest-File-Drop-001.jpg",
+    "source": "Fox News",
+    "publishedAt": "2026-12-25T12:00:18Z"
+  },
+  {
+    "id": "ichlix1g",
+    "type": "news",
+    "title": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports",
+    "description": "Declassified 1952 Pentagon audio reveals Air Force leadership acknowledged inability to explain 20% of tracked UAP incidents, establishing institutional knowledge of anomalous phenomena at the highest command level seven decades ago. The gap between official acknowledgment and public disclosure underscores systematic concealment.",
+    "url": "https://www.foxnews.com/us/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/ufo-declassified-flight-01.jpg",
+    "source": "Fox News",
+    "publishedAt": "2026-12-20T12:00:07Z"
+  },
+  {
+    "id": "7xr7a9e0",
+    "type": "news",
+    "title": "Pentagon’s Ninth UAP File Release Includes 2006 Email Claiming Alien Body Recovered Near Minot Air Force Base",
+    "description": "Ninth Pentagon UAP release contains 2006 civilian testimony of U.S. recovery of an extraterrestrial body, corroborating recovered-craft claims within official government archives. Direct documentation of alleged alien remains in federal records marks escalation in formal disclosure.",
+    "url": "https://www.naturalnews.com/2026-12-17-pentagon-file-release-email-alien-body-recovered.html",
+    "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/uap-declassified-files-alien-body-recovery-claim-minot-air-force-base-8059-13760a1d-original.jpg",
+    "source": "Naturalnews.com",
+    "publishedAt": "2026-12-17T06:00:00Z"
+  },
+  {
+    "id": "1vyknpj1",
+    "type": "news",
+    "title": "Delta Pilots Report Unidentified Lights Over Western Oklahoma During Transcontinental Flight",
+    "description": "Delta Air Lines pilots reported coordinated movements of unidentified craft over sensitive airspace during active commercial flight, with air traffic control audio now in public record. High-credibility witnesses and real-time documentation eliminate conventional explanations and confirm incursions into domestic airspace.",
+    "url": "https://www.naturalnews.com/2026-12-18-delta-pilots-report-unidentified-lights-western-oklahoma.html",
+    "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/unidentified-aerial-phenomena-delta-air-lines-pilots-airbus-a350-flight-8101-feaba3c2-original.jpg",
+    "source": "Naturalnews.com",
+    "publishedAt": "2026-12-18T06:00:00Z"
   }
 ]
