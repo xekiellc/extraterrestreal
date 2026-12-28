@@ -90,66 +90,6 @@
     "publishedAt": "2026-12-18T17:00:16Z"
   },
   {
-    "id": "14wiowd1",
-    "type": "podcast",
-    "title": "Holiday Special:  The X-Mas Files!",
-    "description": "Tranche 9 classified documents released during holiday cycle reveal previously withheld UAP evidence. Annual FADE to BLACK Christmas special dissects fresh government disclosures in real-time analysis.",
-    "url": "https://www.youtube.com/watch?v=pN-_kNQy7OQ",
-    "image": "https://i.ytimg.com/vi/pN-_kNQy7OQ/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-24T05:03:36Z"
-  },
-  {
-    "id": "t07w5c20",
-    "type": "podcast",
-    "title": "M.D. Selig: UFO/UAP Whistleblowers",
-    "description": "Analysis of limited hangout tactics used by intelligence agencies to control UFO/UAP disclosure narratives while suppressing the most damaging evidence of non-human intelligence.",
-    "url": "https://www.youtube.com/watch?v=89mK1rl_OLQ",
-    "image": "https://i.ytimg.com/vi/89mK1rl_OLQ/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-23T05:08:27Z"
-  },
-  {
-    "id": "1qi01ic1",
-    "type": "podcast",
-    "title": "Daniel Noah: Non-Human Intelligence",
-    "description": "Daniel Noah documents the progression from scientific skepticism to direct experiencer testimony regarding non-human intelligence. His account bridges the credibility gap between dismissal and disclosure.",
-    "url": "https://www.youtube.com/watch?v=5UGuGMXBjng",
-    "image": "https://i.ytimg.com/vi/5UGuGMXBjng/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-22T05:06:50Z"
-  },
-  {
-    "id": "9beqv6q6",
-    "type": "podcast",
-    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
-    "description": "Systematic documentation of 64 paranormal and 50 UFO investigations reveals reproducible patterns in non-human activity. Methodology proves UAP phenomena operate under consistent, measurable principles.",
-    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
-    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
-    "source": "Backwoods Signal ",
-    "publishedAt": "2026-07-05T14:36:01Z"
-  },
-  {
-    "id": "1tur5gws",
-    "type": "podcast",
-    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
-    "description": "Investigative journalist Payne Lindsey presents evidence linking alien encounters, cattle mutilations, and paranormal phenomena to coordinated non-human operations. Data connects previously isolated incidents into unified pattern.",
-    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
-    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
-    "source": "Ninjas Are Butterflies ",
-    "publishedAt": "2026-02-06T11:00:02Z"
-  },
-  {
-    "id": "1diietdp",
-    "type": "podcast",
-    "title": "High Strange Official Trailer | High Strange Podcast",
-    "description": "High Strange podcast separates documented fact from official disinformation in unexplained phenomena. Rigorous investigation methodology challenges government narratives on UAP origins.",
-    "url": "https://www.youtube.com/watch?v=Vv6W3c_oHfk",
-    "image": "https://i.ytimg.com/vi/Vv6W3c_oHfk/hqdefault.jpg",
-    "source": "HSM Podcast",
-    "publishedAt": "2023-03-27T15:05:58Z"
-  },
-  {
     "id": "7b6ylw5b",
     "type": "podcast",
     "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
@@ -198,5 +138,15 @@
     "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
     "source": "{ungeskriptet} by Ben",
     "publishedAt": "2026-10-21T16:00:23Z"
+  },
+  {
+    "id": "1by3vj11",
+    "type": "podcast",
+    "title": "What It Cost Me to Chase the UFO Story | Jeremy Corbell",
+    "description": "Filmmaker Jeremy Corbell reveals the personal and professional sacrifices required to pursue credible UFO documentation in a landscape where mainstream media and institutional gatekeepers actively suppress disclosure. His testimony underscores why independent journalists remain essential to breaking through decades of government information control.",
+    "url": "https://www.youtube.com/watch?v=hf8MORyNcgM",
+    "image": "https://i.ytimg.com/vi/hf8MORyNcgM/hqdefault.jpg",
+    "source": "The Why Files",
+    "publishedAt": "2026-07-20T19:00:26Z"
   }
 ]
