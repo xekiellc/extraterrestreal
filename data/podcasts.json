@@ -90,6 +90,66 @@
     "publishedAt": "2026-12-18T17:00:16Z"
   },
   {
+    "id": "14wiowd1",
+    "type": "podcast",
+    "title": "Holiday Special:  The X-Mas Files!",
+    "description": "Annual Christmas special featuring newly released Tranche 9 classified documents on UFO/UAP phenomena. Critical disclosure materials emerge during holiday programming cycle.",
+    "url": "https://www.youtube.com/watch?v=pN-_kNQy7OQ",
+    "image": "https://i.ytimg.com/vi/pN-_kNQy7OQ/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-24T05:03:36Z"
+  },
+  {
+    "id": "t07w5c20",
+    "type": "podcast",
+    "title": "M.D. Selig: UFO/UAP Whistleblowers",
+    "description": "M.D. Selig examines limited hangout strategy—the controlled release of partial truths by government agencies to manage public disclosure of UAP/whistleblower testimony. Exposes how official narratives obscure the full scope of non-human intelligence contact.",
+    "url": "https://www.youtube.com/watch?v=89mK1rl_OLQ",
+    "image": "https://i.ytimg.com/vi/89mK1rl_OLQ/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-23T05:08:27Z"
+  },
+  {
+    "id": "1qi01ic1",
+    "type": "podcast",
+    "title": "Daniel Noah: Non-Human Intelligence",
+    "description": "Daniel Noah traces evolution from skeptic to direct experiencer with non-human intelligence, documenting personal evidence and testimony that validates decades of suppressed UFO contact reports. First-hand account validates experiencer credibility in disclosure discourse.",
+    "url": "https://www.youtube.com/watch?v=5UGuGMXBjng",
+    "image": "https://i.ytimg.com/vi/5UGuGMXBjng/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-22T05:06:50Z"
+  },
+  {
+    "id": "9beqv6q6",
+    "type": "podcast",
+    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
+    "description": "Investigative methodology for 64 paranormal and 50 UFO cases reveals systematic approach to collecting verifiable evidence of high strangeness. Field protocols essential for establishing credible baseline documentation beyond government obfuscation.",
+    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
+    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
+    "source": "Backwoods Signal ",
+    "publishedAt": "2026-07-05T14:36:01Z"
+  },
+  {
+    "id": "1tur5gws",
+    "type": "podcast",
+    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
+    "description": "Payne Lindsey delivers comprehensive analysis connecting alien encounters, livestock mutilations, and paranormal activity as coordinated phenomena. Evidence links non-human intelligence operational presence on Earth to sustained biological investigation.",
+    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
+    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
+    "source": "Ninjas Are Butterflies ",
+    "publishedAt": "2026-02-06T11:00:02Z"
+  },
+  {
+    "id": "1diietdp",
+    "type": "podcast",
+    "title": "High Strange Official Trailer | High Strange Podcast",
+    "description": "High Strange investigative podcast separates documented evidence from speculation on unexplained aerial phenomena and non-human activity. Credible examination of verifiable incidents government agencies continue to deny or classify.",
+    "url": "https://www.youtube.com/watch?v=Vv6W3c_oHfk",
+    "image": "https://i.ytimg.com/vi/Vv6W3c_oHfk/hqdefault.jpg",
+    "source": "HSM Podcast",
+    "publishedAt": "2023-03-27T15:05:58Z"
+  },
+  {
     "id": "7b6ylw5b",
     "type": "podcast",
     "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
@@ -138,15 +198,5 @@
     "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
     "source": "{ungeskriptet} by Ben",
     "publishedAt": "2026-10-21T16:00:23Z"
-  },
-  {
-    "id": "1by3vj11",
-    "type": "podcast",
-    "title": "What It Cost Me to Chase the UFO Story | Jeremy Corbell",
-    "description": "Filmmaker Jeremy Corbell reveals the personal and professional sacrifices required to pursue credible UFO documentation in a landscape where mainstream media and institutional gatekeepers actively suppress disclosure. His testimony underscores why independent journalists remain essential to breaking through decades of government information control.",
-    "url": "https://www.youtube.com/watch?v=hf8MORyNcgM",
-    "image": "https://i.ytimg.com/vi/hf8MORyNcgM/hqdefault.jpg",
-    "source": "The Why Files",
-    "publishedAt": "2026-07-20T19:00:26Z"
   }
 ]
