@@ -40,16 +40,6 @@
     "publishedAt": "2026-12-23T23:00:21Z"
   },
   {
-    "id": "1l0crr01",
-    "type": "video",
-    "title": "UFO Researcher Ross Coulthart Drops Earth-Shattering Alien Claim",
-    "description": "Investigative journalist Ross Coulthart presents verifiable evidence of extraterrestrial presence, breaking through decades of official denial.",
-    "url": "https://www.youtube.com/watch?v=0n3VhTx9VHA",
-    "image": "https://i.ytimg.com/vi/0n3VhTx9VHA/hqdefault.jpg",
-    "source": "Lainey and Ben",
-    "publishedAt": "2026-12-21T20:00:02Z"
-  },
-  {
     "id": "m7zwzqb5",
     "type": "video",
     "title": "Ross Coulthart: Pentagon is playing games with disclosure",
@@ -58,6 +48,16 @@
     "image": "https://i.ytimg.com/vi/0HJZwIjuKlM/hqdefault.jpg",
     "source": "NewsNation",
     "publishedAt": "2026-12-21T14:00:33Z"
+  },
+  {
+    "id": "18an6na1",
+    "type": "video",
+    "title": "UFO Disclosure: Ross Coulthart Finally Admits the Truth",
+    "description": "Investigative journalist Ross Coulthart confronts stalled disclosure efforts and information recycling within official channels, signaling critical junctures in government transparency on UAP phenomena.",
+    "url": "https://www.youtube.com/watch?v=EGCMlpZVCeY",
+    "image": "https://i.ytimg.com/vi/EGCMlpZVCeY/hqdefault.jpg",
+    "source": "TalesOnTheGo",
+    "publishedAt": "2026-12-21T04:49:59Z"
   },
   {
     "id": "5lw3uj86",
@@ -120,6 +120,16 @@
     "publishedAt": "2026-12-17T04:00:46Z"
   },
   {
+    "id": "15lqewjp",
+    "type": "video",
+    "title": "What Came Over People in the Arizona Desert is CHILLING | Dr Steven Greer",
+    "description": "Dr. Steven Greer documents the origins of CE5 contact protocols and reveals methodology for direct human-extraterrestrial communication, establishing reproducible framework for contact initiation.",
+    "url": "https://www.youtube.com/watch?v=QD9TSqyGvOk",
+    "image": "https://i.ytimg.com/vi/QD9TSqyGvOk/hqdefault.jpg",
+    "source": "Best of Dr Steven Greer",
+    "publishedAt": "2026-12-26T16:00:29Z"
+  },
+  {
     "id": "13hz6p2b",
     "type": "video",
     "title": "The Water-Powered Engine Hidden Inside a Patent on PURPOSE | Steven Greer",
@@ -138,16 +148,6 @@
     "image": "https://i.ytimg.com/vi/IR2fn9HDUS0/hqdefault.jpg",
     "source": "PDO News Bites",
     "publishedAt": "2026-12-17T00:00:12Z"
-  },
-  {
-    "id": "29yg0y5y",
-    "type": "video",
-    "title": "He Claims a Fortune 50 Boss Hid Free Energy 😳 #Shorts",
-    "description": "Dr. Steven Greer documents testimony from a Fortune 50 executive regarding suppressed free energy technology—evidence of coordinated institutional concealment of non-conventional energy systems with potential to transform civilization.",
-    "url": "https://www.youtube.com/watch?v=3cyn4L8b1ZI",
-    "image": "https://i.ytimg.com/vi/3cyn4L8b1ZI/hqdefault.jpg",
-    "source": "Ember & Evidence",
-    "publishedAt": "2026-12-16T22:44:46Z"
   },
   {
     "id": "1lhwjjv3",
@@ -230,13 +230,13 @@
     "publishedAt": "2022-12-28T03:47:10Z"
   },
   {
-    "id": "1iay6js1",
+    "id": "8hbs8t1a",
     "type": "video",
-    "title": "Congressman Eric Burlison Has a Lead on a &quot;Reptilian Shootout&quot; Witness?! | UAP News",
-    "description": "Congressional investigator identifies witness testimony regarding hostile extraterrestrial confrontation, suggesting armed conflict scenarios withheld from public record.",
-    "url": "https://www.youtube.com/watch?v=ep5sBdRfu6o",
-    "image": "https://i.ytimg.com/vi/ep5sBdRfu6o/hqdefault.jpg",
-    "source": "Down To Earth With Kristian Harloff (UAP NEWS)",
-    "publishedAt": "2026-12-23T16:45:11Z"
+    "title": "Obama, a Navy Pilot and a Whistleblower on What They Know About UFOs",
+    "description": "Former President Obama, corroborated by Navy pilot David Fravor and whistleblower testimony, confirms existence of unidentified aerial objects with documented flight characteristics beyond current aerospace capability.",
+    "url": "https://www.youtube.com/watch?v=1KgB53Ba50g",
+    "image": "https://i.ytimg.com/vi/1KgB53Ba50g/hqdefault.jpg",
+    "source": "OlderThanGenesis",
+    "publishedAt": "2026-12-23T16:45:24Z"
   }
 ]
