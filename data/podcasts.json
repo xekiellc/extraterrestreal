@@ -10,16 +10,6 @@
     "publishedAt": "2026-11-22T13:00:08Z"
   },
   {
-    "id": "zlmpjzon",
-    "type": "podcast",
-    "title": "The UFO summoning experiment: What Ross Coulthart witnessed in Australia | Reality Check",
-    "description": "Documented evidence that human consciousness can facilitate UAP manifestation, witnessed firsthand by credentialed investigative journalist in controlled Australian setting. Challenges materialist paradigm and suggests non-conventional interaction protocols with non-human intelligence.",
-    "url": "https://www.youtube.com/watch?v=DttajyxHFN4",
-    "image": "https://i.ytimg.com/vi/DttajyxHFN4/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-11-17T22:00:11Z"
-  },
-  {
     "id": "pwx4rndn",
     "type": "podcast",
     "title": "UAP Top 10 Episode 8 Need to Know",
@@ -28,6 +18,16 @@
     "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
     "source": "ANOMALOUS Documentary",
     "publishedAt": "2026-11-10T15:10:00Z"
+  },
+  {
+    "id": "44uafr15",
+    "type": "podcast",
+    "title": "What Should We Tell The Children?",
+    "description": "Preparing the next generation for disclosure requires a fundamental shift in how society frames extraterrestrial reality. Educational frameworks must move beyond denial and equip children with the cognitive tools to understand humanity's place in a populated cosmos.",
+    "url": "https://www.youtube.com/watch?v=vzLoTaxVmNE",
+    "image": "https://i.ytimg.com/vi/vzLoTaxVmNE/hqdefault.jpg",
+    "source": "Stellar Productions",
+    "publishedAt": "2026-09-06T15:48:09Z"
   },
   {
     "id": "3fonvzgp",
@@ -178,25 +178,5 @@
     "image": "https://i.ytimg.com/vi/aOt1eBymiII/hqdefault.jpg",
     "source": "Area52 Clips",
     "publishedAt": "2026-12-08T21:45:20Z"
-  },
-  {
-    "id": "foopyij0",
-    "type": "podcast",
-    "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
-    "description": "Former UAP Task Force director reveals classified government secrets on record, confirming institutional knowledge of recovered non-human technology. Direct testimony from official position validates decades of suppression claims.",
-    "url": "https://www.youtube.com/watch?v=FLsJjxsoW6s",
-    "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
-    "source": "Jack Osbourne",
-    "publishedAt": "2026-11-24T14:00:00Z"
-  },
-  {
-    "id": "19kjkdnk",
-    "type": "podcast",
-    "title": "Hier geht etwas vor sich – keiner weiß, was (UFO-Experte)",
-    "description": "German-language investigation based on whistleblower testimony, military pilot corroboration, and classified witness accounts documents anomalous activity requiring immediate disclosure. Something is happening—official explanation impossible.",
-    "url": "https://www.youtube.com/watch?v=Feuyd0BHKEQ",
-    "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
-    "source": "{ungeskriptet} by Ben",
-    "publishedAt": "2026-10-21T16:00:23Z"
   }
 ]
