@@ -10,6 +10,16 @@
     "publishedAt": "2026-11-22T13:00:08Z"
   },
   {
+    "id": "zlmpjzon",
+    "type": "podcast",
+    "title": "The UFO summoning experiment: What Ross Coulthart witnessed in Australia | Reality Check",
+    "description": "Investigative journalist Ross Coulthart documents evidence that human consciousness can facilitate UAP contact during controlled field experiments in Australia, suggesting non-random intelligence behind sightings.",
+    "url": "https://www.youtube.com/watch?v=DttajyxHFN4",
+    "image": "https://i.ytimg.com/vi/DttajyxHFN4/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-11-17T22:00:11Z"
+  },
+  {
     "id": "pwx4rndn",
     "type": "podcast",
     "title": "UAP Top 10 Episode 8 Need to Know",
@@ -18,16 +28,6 @@
     "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
     "source": "ANOMALOUS Documentary",
     "publishedAt": "2026-11-10T15:10:00Z"
-  },
-  {
-    "id": "44uafr15",
-    "type": "podcast",
-    "title": "What Should We Tell The Children?",
-    "description": "Preparing the next generation for disclosure requires deliberate, honest communication about UFOs and anomalous phenomena. Educational frameworks must address what governments have concealed and why truth matters for informed citizenry.",
-    "url": "https://www.youtube.com/watch?v=vzLoTaxVmNE",
-    "image": "https://i.ytimg.com/vi/vzLoTaxVmNE/hqdefault.jpg",
-    "source": "Stellar Productions",
-    "publishedAt": "2026-09-06T15:48:09Z"
   },
   {
     "id": "3fonvzgp",
@@ -97,7 +97,7 @@
     "url": "https://www.youtube.com/watch?v=GEDS7iYoptA",
     "image": "https://i.ytimg.com/vi/GEDS7iYoptA/hqdefault.jpg",
     "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-30T20:19:53Z"
+    "publishedAt": "2026-12-31T05:03:30Z"
   },
   {
     "id": "yozcf215",
@@ -150,36 +150,6 @@
     "publishedAt": "2023-03-27T15:05:58Z"
   },
   {
-    "id": "7b6ylw5b",
-    "type": "podcast",
-    "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
-    "description": "The 1933 Magenta UFO crash represents one of history's most significant non-human contact events, with layers of government concealment suggesting extreme classification protocols remain active. Investigation exposes decades of institutional secrecy.",
-    "url": "https://www.youtube.com/watch?v=A5yp9NjPTbw",
-    "image": "https://i.ytimg.com/vi/A5yp9NjPTbw/hqdefault.jpg",
-    "source": "Disclosure Team",
-    "publishedAt": "2026-12-20T21:30:06Z"
-  },
-  {
-    "id": "ydo04m1t",
-    "type": "podcast",
-    "title": "The Varginha Crash and Calvine UFO credibility on the line? - Vinnie Adams | ep. 107",
-    "description": "The Varginha crash and Calvine UFO cases face credibility scrutiny as government suppression efforts intensify. Evidence of physical contact and biological specimens challenges official denial.",
-    "url": "https://www.youtube.com/watch?v=bT-7zCVlqM0",
-    "image": "https://i.ytimg.com/vi/bT-7zCVlqM0/hqdefault.jpg",
-    "source": "Area52 Clips",
-    "publishedAt": "2026-12-10T05:00:04Z"
-  },
-  {
-    "id": "j6hoic4k",
-    "type": "podcast",
-    "title": "Disclosure will reveal the mysteries of all alien races - Vinnie Adams | ep. 107",
-    "description": "Full disclosure will reveal multiple distinct alien civilizations operating on Earth with varying agendas and technologies. Intelligence frameworks suggest at least five separate non-human species involved in documented contact events.",
-    "url": "https://www.youtube.com/watch?v=aOt1eBymiII",
-    "image": "https://i.ytimg.com/vi/aOt1eBymiII/hqdefault.jpg",
-    "source": "Area52 Clips",
-    "publishedAt": "2026-12-08T21:45:20Z"
-  },
-  {
     "id": "foopyij0",
     "type": "podcast",
     "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
@@ -198,5 +168,15 @@
     "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
     "source": "{ungeskriptet} by Ben",
     "publishedAt": "2026-10-21T16:00:23Z"
+  },
+  {
+    "id": "1by3vj11",
+    "type": "podcast",
+    "title": "What It Cost Me to Chase the UFO Story | Jeremy Corbell",
+    "description": "Jeremy Corbell details the professional and personal costs of sustained UFO/UAP investigation, exposing how institutional barriers silence journalists pursuing the disclosure story.",
+    "url": "https://www.youtube.com/watch?v=hf8MORyNcgM",
+    "image": "https://i.ytimg.com/vi/hf8MORyNcgM/hqdefault.jpg",
+    "source": "The Why Files",
+    "publishedAt": "2026-07-20T19:00:26Z"
   }
 ]
