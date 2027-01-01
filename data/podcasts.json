@@ -10,6 +10,16 @@
     "publishedAt": "2026-11-22T13:00:08Z"
   },
   {
+    "id": "zlmpjzon",
+    "type": "podcast",
+    "title": "The UFO summoning experiment: What Ross Coulthart witnessed in Australia | Reality Check",
+    "description": "Investigative journalist Ross Coulthart documents evidence that human consciousness can facilitate UFO contact—a finding that challenges conventional physics and suggests non-human intelligence responds to focused intention.",
+    "url": "https://www.youtube.com/watch?v=DttajyxHFN4",
+    "image": "https://i.ytimg.com/vi/DttajyxHFN4/hqdefault.jpg",
+    "source": "NewsNation",
+    "publishedAt": "2026-11-17T22:00:11Z"
+  },
+  {
     "id": "pwx4rndn",
     "type": "podcast",
     "title": "UAP Top 10 Episode 8 Need to Know",
@@ -18,16 +28,6 @@
     "image": "https://i.ytimg.com/vi/Hx_BcESXNME/hqdefault.jpg",
     "source": "ANOMALOUS Documentary",
     "publishedAt": "2026-11-10T15:10:00Z"
-  },
-  {
-    "id": "44uafr15",
-    "type": "podcast",
-    "title": "What Should We Tell The Children?",
-    "description": "Educational frameworks for disclosing UAP reality to younger generations are essential as government transparency accelerates. Parents and educators need vetted guidance on normalizing extraterrestrial contact within child development contexts.",
-    "url": "https://www.youtube.com/watch?v=vzLoTaxVmNE",
-    "image": "https://i.ytimg.com/vi/vzLoTaxVmNE/hqdefault.jpg",
-    "source": "Stellar Productions",
-    "publishedAt": "2026-09-06T15:48:09Z"
   },
   {
     "id": "3fonvzgp",
@@ -90,6 +90,36 @@
     "publishedAt": "2026-12-21T14:00:08Z"
   },
   {
+    "id": "1r83skd1",
+    "type": "podcast",
+    "title": "Richard Dolan: 2026 UFO Re-Cap!",
+    "description": "Richard Dolan provides critical analysis of 2026 UFO developments and government disclosure trajectory, offering inside assessment of accelerating revelations in the post-2024 landscape.",
+    "url": "https://www.youtube.com/watch?v=GEDS7iYoptA",
+    "image": "https://i.ytimg.com/vi/GEDS7iYoptA/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-31T05:03:30Z"
+  },
+  {
+    "id": "yozcf215",
+    "type": "podcast",
+    "title": "THEY HAVE ALIEN BODIES!",
+    "description": "Direct testimony surfaces regarding recovered non-human biological entities in government custody, corroborating decades of suppressed crash retrieval documentation.",
+    "url": "https://www.youtube.com/watch?v=a16AvW0p1kg",
+    "image": "https://i.ytimg.com/vi/a16AvW0p1kg/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-30T16:24:13Z"
+  },
+  {
+    "id": "14wiowd1",
+    "type": "podcast",
+    "title": "Holiday Special:  The X-Mas Files!",
+    "description": "Tranche 9 classified UFO documents enter public discourse, marking unprecedented access to previously sequestered government records on extraterrestrial contact.",
+    "url": "https://www.youtube.com/watch?v=pN-_kNQy7OQ",
+    "image": "https://i.ytimg.com/vi/pN-_kNQy7OQ/hqdefault.jpg",
+    "source": "FADE TO BLACK Radio",
+    "publishedAt": "2026-12-24T05:03:36Z"
+  },
+  {
     "id": "9beqv6q6",
     "type": "podcast",
     "title": "Uncovering High Strangeness: My Full Investigative Workflow",
@@ -120,6 +150,46 @@
     "publishedAt": "2023-03-27T15:05:58Z"
   },
   {
+    "id": "7b6ylw5b",
+    "type": "podcast",
+    "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
+    "description": "The 1933 Magenta crash represents a pre-Roswell recovery event deliberately erased from official history—archival evidence now establishes this as a foundational case in the government's century-long concealment.",
+    "url": "https://www.youtube.com/watch?v=A5yp9NjPTbw",
+    "image": "https://i.ytimg.com/vi/A5yp9NjPTbw/hqdefault.jpg",
+    "source": "Disclosure Team",
+    "publishedAt": "2026-12-20T21:30:06Z"
+  },
+  {
+    "id": "ydo04m1t",
+    "type": "podcast",
+    "title": "The Varginha Crash and Calvine UFO credibility on the line? - Vinnie Adams | ep. 107",
+    "description": "The Varginha crash and Calvine photograph credibility reassessed against new evidentiary standards, forcing recalibration of institutional dismissal of well-documented encounters.",
+    "url": "https://www.youtube.com/watch?v=bT-7zCVlqM0",
+    "image": "https://i.ytimg.com/vi/bT-7zCVlqM0/hqdefault.jpg",
+    "source": "Area52 Clips",
+    "publishedAt": "2026-12-10T05:00:04Z"
+  },
+  {
+    "id": "j6hoic4k",
+    "type": "podcast",
+    "title": "Disclosure will reveal the mysteries of all alien races - Vinnie Adams | ep. 107",
+    "description": "Full disclosure imminent will expose the existence and nature of multiple extraterrestrial species operating in Earth's sphere—knowledge that reframes human civilization's place in the cosmos.",
+    "url": "https://www.youtube.com/watch?v=aOt1eBymiII",
+    "image": "https://i.ytimg.com/vi/aOt1eBymiII/hqdefault.jpg",
+    "source": "Area52 Clips",
+    "publishedAt": "2026-12-08T21:45:20Z"
+  },
+  {
+    "id": "glt8j9dl",
+    "type": "podcast",
+    "title": "Could a radar &#39;UFO&#39; be an electronic illusion?",
+    "description": "Jacques Vallée examines whether the 2004 USS Nimitz encounter can be explained as radar artifacts, ultimately establishing that advanced non-human propulsion remains the only viable explanation for documented performance characteristics.",
+    "url": "https://www.youtube.com/watch?v=5n0HuOMvqVU",
+    "image": "https://i.ytimg.com/vi/5n0HuOMvqVU/hqdefault.jpg",
+    "source": "Hidden Files Uncovered",
+    "publishedAt": "2026-12-12T15:00:22Z"
+  },
+  {
     "id": "foopyij0",
     "type": "podcast",
     "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
@@ -128,25 +198,5 @@
     "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
     "source": "Jack Osbourne",
     "publishedAt": "2026-11-24T14:00:00Z"
-  },
-  {
-    "id": "19kjkdnk",
-    "type": "podcast",
-    "title": "Hier geht etwas vor sich – keiner weiß, was (UFO-Experte)",
-    "description": "Robert Fleischer presents compiled testimony from military pilots, combat witnesses, and government whistleblowers documenting ongoing UAP activity with no conventional explanation. The convergence of credible military sources confirms institutional knowledge of non-terrestrial phenomena.",
-    "url": "https://www.youtube.com/watch?v=Feuyd0BHKEQ",
-    "image": "https://i.ytimg.com/vi/Feuyd0BHKEQ/hqdefault.jpg",
-    "source": "{ungeskriptet} by Ben",
-    "publishedAt": "2026-10-21T16:00:23Z"
-  },
-  {
-    "id": "nkbxate9",
-    "type": "podcast",
-    "title": "Dr. Phil read the UAP files before the public, here&#39;s what he found | Reality Check",
-    "description": "Dr. Phil McGraw accessed classified UAP documentation ahead of public release, revealing what government gatekeepers have long concealed. His firsthand analysis of these files provides rare insider corroboration of advanced phenomena suppression.",
-    "url": "https://www.youtube.com/watch?v=bhA-E57oQW8",
-    "image": "https://i.ytimg.com/vi/bhA-E57oQW8/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-07-21T21:00:06Z"
   }
 ]
