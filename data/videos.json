@@ -1,5 +1,25 @@
 [
   {
+    "id": "1q5si7v5",
+    "type": "video",
+    "title": "Jeremy Corbell Calls Jeff Nuccetelli a Liar as Vanguard Drama Explodes",
+    "description": "Jeremy Corbell directly accuses Jeff Nuccetelli of fabricating claims about Vanguard, signaling internal fracture within disclosure advocacy circles over credibility and evidence standards.",
+    "url": "https://www.youtube.com/watch?v=oTkBJo7-aug",
+    "image": "https://i.ytimg.com/vi/oTkBJo7-aug/hqdefault.jpg",
+    "source": "The Astral",
+    "publishedAt": "2027-01-01T17:12:43Z"
+  },
+  {
+    "id": "ekcld8cu",
+    "type": "video",
+    "title": "The Filmmaker Who Says No Craft Is Coming",
+    "description": "A filmmaker preemptively identifies a specific disinformation narrative—an approaching extraterrestrial craft—suggesting coordinated counter-disclosure efforts are already in motion.",
+    "url": "https://www.youtube.com/watch?v=hfbHmwXsbWI",
+    "image": "https://i.ytimg.com/vi/hfbHmwXsbWI/hqdefault.jpg",
+    "source": "Lens of Logic",
+    "publishedAt": "2026-12-31T14:00:21Z"
+  },
+  {
     "id": "3vk6o7w6",
     "type": "video",
     "title": "What’s Next in 2027?",
@@ -8,26 +28,6 @@
     "image": "https://i.ytimg.com/vi/hOywXB1Hn24/hqdefault.jpg",
     "source": "Jeremy Corbell",
     "publishedAt": "2026-12-31T05:00:08Z"
-  },
-  {
-    "id": "w8scm6bq",
-    "type": "video",
-    "title": "2026 YEAR IN REVIEW... AND WHAT COMES NEXT...",
-    "description": "Corbell and Knapp's comprehensive 2026 year-end analysis exposes the accelerating pace of government UFO disclosures and what institutional resistance persists. Essential overview of the disclosure timeline as it unfolds.",
-    "url": "https://www.youtube.com/watch?v=prKOyoGrvX0",
-    "image": "https://i.ytimg.com/vi/prKOyoGrvX0/hqdefault.jpg",
-    "source": "Jeremy Corbell",
-    "publishedAt": "2026-12-31T03:19:09Z"
-  },
-  {
-    "id": "vckhhf1l",
-    "type": "video",
-    "title": "UFO Disclosure Under Fire | Jeremy Corbell and Unverified Whistleblower Claims",
-    "description": "A government insider has come forward with direct testimony regarding UFO crash retrievals and classified recovery operations. This account represents the type of firsthand witness evidence essential to breaking decades of institutional secrecy.",
-    "url": "https://www.youtube.com/watch?v=MrQ1Mimx3BY",
-    "image": "https://i.ytimg.com/vi/MrQ1Mimx3BY/hqdefault.jpg",
-    "source": "TalesOnTheGo",
-    "publishedAt": "2026-12-29T00:34:51Z"
   },
   {
     "id": "rx29oj1s",
@@ -90,16 +90,6 @@
     "publishedAt": "2026-12-24T00:00:31Z"
   },
   {
-    "id": "1r83skd1",
-    "type": "video",
-    "title": "Richard Dolan: 2026 UFO Re-Cap!",
-    "description": "Dolan provides authoritative assessment of 2026's pivotal UFO disclosure developments and their geopolitical implications. Year-end analysis from leading disclosure researcher.",
-    "url": "https://www.youtube.com/watch?v=GEDS7iYoptA",
-    "image": "https://i.ytimg.com/vi/GEDS7iYoptA/hqdefault.jpg",
-    "source": "FADE TO BLACK Radio",
-    "publishedAt": "2026-12-31T05:03:30Z"
-  },
-  {
     "id": "1t95bvn1",
     "type": "video",
     "title": "UFO Secrecy: Why the Government Kept the Topic Fringe",
@@ -118,6 +108,16 @@
     "image": "https://i.ytimg.com/vi/miPZ3nA8CIE/hqdefault.jpg",
     "source": "Free Audiobook",
     "publishedAt": "2026-12-29T15:04:09Z"
+  },
+  {
+    "id": "1d0z4qb1",
+    "type": "video",
+    "title": "The Creepiest NORDIC Encounters - Richard Dolan | ep. 112",
+    "description": "Richard Dolan documents patterns in Nordic-type UAP encounters, establishing consistency in witness testimony across decades that suggests structured non-human contact protocols.",
+    "url": "https://www.youtube.com/watch?v=ePdnFIGYTgk",
+    "image": "https://i.ytimg.com/vi/ePdnFIGYTgk/hqdefault.jpg",
+    "source": "Area52",
+    "publishedAt": "2026-12-25T17:00:18Z"
   },
   {
     "id": "1yg14xk1",
@@ -170,14 +170,14 @@
     "publishedAt": "2026-09-20T19:30:17Z"
   },
   {
-    "id": "1wf4gnah",
+    "id": "3gmox211",
     "type": "video",
-    "title": "White House authorized secret UFO &#39;retrieval&#39; program, Coulthart says | Reality Check",
-    "description": "White House authorization of covert UFO retrieval operations confirms decades of classified recovery programs operating outside congressional oversight. Official acknowledgment signals imminent disclosure of non-terrestrial craft in government custody.",
-    "url": "https://www.youtube.com/watch?v=UOrqnmADfMw",
-    "image": "https://i.ytimg.com/vi/UOrqnmADfMw/hqdefault.jpg",
-    "source": "NewsNation",
-    "publishedAt": "2026-08-30T12:00:06Z"
+    "title": "80 Years of UFO Crash Retrieval and Reverse Engineering: A Timeline",
+    "description": "Eight decades of documented crash retrievals and reverse-engineering programs reveal a continuous institutional framework for managing recovered craft technology outside civilian oversight.",
+    "url": "https://www.youtube.com/watch?v=o4czWtSxGig",
+    "image": "https://i.ytimg.com/vi/o4czWtSxGig/hqdefault.jpg",
+    "source": "UAP Gerb",
+    "publishedAt": "2026-09-18T19:16:14Z"
   },
   {
     "id": "13jzif32",

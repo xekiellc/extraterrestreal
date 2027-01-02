@@ -30,6 +30,36 @@
     "publishedAt": "2026-11-10T15:10:00Z"
   },
   {
+    "id": "3fonvzgp",
+    "type": "podcast",
+    "title": "Did Jake Barber Recover a UFO Made of BIOLOGICAL METAL?",
+    "description": "Jake Barber's UFO retrieval claims now include evidence of biological metallic construction—a material composition that contradicts terrestrial engineering and demands immediate scientific analysis.",
+    "url": "https://www.youtube.com/watch?v=E72byGdS4DQ",
+    "image": "https://i.ytimg.com/vi/E72byGdS4DQ/hqdefault.jpg",
+    "source": "That UFO Podcast",
+    "publishedAt": "2026-12-21T21:59:13Z"
+  },
+  {
+    "id": "9qh62o12",
+    "type": "podcast",
+    "title": "Atlas of Unidentified Flying Objects: Andy McGrillen: 9781805708780 #Shorts",
+    "description": "Andy McGrillen's Atlas of Unidentified Flying Objects catalogs documented sightings with systematic rigor, providing researchers and the public a comprehensive reference for verified UAP encounters.",
+    "url": "https://www.youtube.com/watch?v=-QpYQukY_-4",
+    "image": "https://i.ytimg.com/vi/-QpYQukY_-4/hqdefault.jpg",
+    "source": "Unseen Realm News",
+    "publishedAt": "2026-12-21T16:00:30Z"
+  },
+  {
+    "id": "1bej5ftj",
+    "type": "podcast",
+    "title": "The Varginha Incident: Witness Accounts and the Search for Evidence",
+    "description": "The 1996 Varginha incident remains Brazil's most credible mass-witness UFO case; new investigation reveals corroborated testimony that governments have actively suppressed.",
+    "url": "https://www.youtube.com/watch?v=Bq8BR6GTb5E",
+    "image": "https://i.ytimg.com/vi/Bq8BR6GTb5E/hqdefault.jpg",
+    "source": "Evrenin Ötesi UFO Arşivi",
+    "publishedAt": "2026-12-15T17:33:23Z"
+  },
+  {
     "id": "q7bckdh6",
     "type": "podcast",
     "title": "UFOs: Past, Present, and Future | A New Year Special!",
@@ -90,6 +120,36 @@
     "publishedAt": "2026-12-24T05:03:36Z"
   },
   {
+    "id": "9beqv6q6",
+    "type": "podcast",
+    "title": "Uncovering High Strangeness: My Full Investigative Workflow",
+    "description": "Backwoods Signal's investigative methodology—64 paranormal and 50 UFO cases—establishes evidentiary standards that expose how mainstream institutions fail to document high strangeness.",
+    "url": "https://www.youtube.com/watch?v=p3rwwNTFUHw",
+    "image": "https://i.ytimg.com/vi/p3rwwNTFUHw/hqdefault.jpg",
+    "source": "Backwoods Signal ",
+    "publishedAt": "2026-07-05T14:36:01Z"
+  },
+  {
+    "id": "1tur5gws",
+    "type": "podcast",
+    "title": "Alien Encounters, Mutilations, &amp; The Paranormal w/ Payne Lindsey | EP. 180 | Ninjas Are Butterflies",
+    "description": "Payne Lindsey examines the documented pattern of alien encounters, livestock mutilations, and paranormal activity as interconnected phenomena indicating non-human intelligence operations on Earth.",
+    "url": "https://www.youtube.com/watch?v=0aqTXgilkEU",
+    "image": "https://i.ytimg.com/vi/0aqTXgilkEU/hqdefault.jpg",
+    "source": "Ninjas Are Butterflies ",
+    "publishedAt": "2026-02-06T11:00:02Z"
+  },
+  {
+    "id": "1diietdp",
+    "type": "podcast",
+    "title": "High Strange Official Trailer | High Strange Podcast",
+    "description": "High Strange Podcast separates verified UAP evidence from speculation, investigating strange phenomena with journalistic accountability to counter decades of official denial.",
+    "url": "https://www.youtube.com/watch?v=Vv6W3c_oHfk",
+    "image": "https://i.ytimg.com/vi/Vv6W3c_oHfk/hqdefault.jpg",
+    "source": "HSM Podcast",
+    "publishedAt": "2023-03-27T15:05:58Z"
+  },
+  {
     "id": "7b6ylw5b",
     "type": "podcast",
     "title": "The 1933 UFO Crash: A Web of Secrets - Magenta Project",
@@ -118,5 +178,25 @@
     "image": "https://i.ytimg.com/vi/aOt1eBymiII/hqdefault.jpg",
     "source": "Area52 Clips",
     "publishedAt": "2026-12-08T21:45:20Z"
+  },
+  {
+    "id": "glt8j9dl",
+    "type": "podcast",
+    "title": "Could a radar &#39;UFO&#39; be an electronic illusion?",
+    "description": "Jacques Vallée reexamines the 2004 USS Nimitz Tic Tac encounter on Joe Rogan, exposing radar data inconsistencies that challenge the electronic illusion theory and reinforce extraterrestrial origins.",
+    "url": "https://www.youtube.com/watch?v=5n0HuOMvqVU",
+    "image": "https://i.ytimg.com/vi/5n0HuOMvqVU/hqdefault.jpg",
+    "source": "Hidden Files Uncovered",
+    "publishedAt": "2026-12-12T15:00:22Z"
+  },
+  {
+    "id": "foopyij0",
+    "type": "podcast",
+    "title": "Former UAP Task Force Director Jay Stratton Reveals Government UFO Secrets",
+    "description": "Former U.S. UAP Task Force director Jay Stratton breaks decades of institutional silence, revealing classified government knowledge of UFO phenomena in his bestselling account.",
+    "url": "https://www.youtube.com/watch?v=FLsJjxsoW6s",
+    "image": "https://i.ytimg.com/vi/FLsJjxsoW6s/hqdefault.jpg",
+    "source": "Jack Osbourne",
+    "publishedAt": "2026-11-24T14:00:00Z"
   }
 ]
